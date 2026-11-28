@@ -1,10 +1,10 @@
 {
-"last_run":"2026-11-28T17:01:41+00:00",
+"last_run":"2026-11-28T17:56:53+00:00",
 "every_minutes":60,
-"collected":3503,
+"collected":3505,
 "matched":41,
 "new":2,
-"open":111,
+"open":113,
 "sources":[
 {
 "key":"worldbank",
@@ -29,7 +29,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":2028,
+"count":2029,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -64,7 +64,7 @@
 },
 {
 "key":"abudhabi_adgpg",
-"count":94,
+"count":95,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-11-28T16:24:11+00:00",
+"last_seen":"2026-11-28T17:24:34+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
