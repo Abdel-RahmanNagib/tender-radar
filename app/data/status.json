@@ -1,10 +1,10 @@
 {
-"last_run":"2026-11-28T17:56:53+00:00",
+"last_run":"2026-11-28T19:08:41+00:00",
 "every_minutes":60,
-"collected":3505,
+"collected":3503,
 "matched":41,
 "new":2,
-"open":113,
+"open":115,
 "sources":[
 {
 "key":"worldbank",
@@ -15,7 +15,7 @@
 },
 {
 "key":"etimad",
-"count":204,
+"count":203,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -29,7 +29,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":2029,
+"count":2028,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-11-28T17:24:34+00:00",
+"last_seen":"2026-11-28T18:24:28+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
