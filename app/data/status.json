@@ -1,10 +1,10 @@
 {
-"last_run":"2026-11-28T14:17:34+00:00",
+"last_run":"2026-11-28T15:59:43+00:00",
 "every_minutes":60,
 "collected":3503,
 "matched":41,
 "new":2,
-"open":107,
+"open":109,
 "sources":[
 {
 "key":"worldbank",
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-11-28T13:23:38+00:00",
+"last_seen":"2026-11-28T15:25:01+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":11
+"snapshots":12
 },
 "channels":{
 "ntfy":true,
