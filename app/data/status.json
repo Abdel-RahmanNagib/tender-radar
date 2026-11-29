@@ -1,10 +1,10 @@
 {
-"last_run":"2026-11-29T19:09:57+00:00",
+"last_run":"2026-11-29T20:07:01+00:00",
 "every_minutes":60,
-"collected":3448,
+"collected":3430,
 "matched":41,
 "new":2,
-"open":151,
+"open":153,
 "sources":[
 {
 "key":"worldbank",
@@ -57,14 +57,14 @@
 },
 {
 "key":"dubai_esupply",
-"count":256,
+"count":240,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"abudhabi_adgpg",
-"count":95,
+"count":94,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":12,
+"count":11,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-11-29T18:25:20+00:00",
+"last_seen":"2026-11-29T19:23:13+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
