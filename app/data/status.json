@@ -1,16 +1,16 @@
 {
-"last_run":"2026-12-01T22:55:16+00:00",
+"last_run":"2026-12-02T00:52:17+00:00",
 "every_minutes":60,
-"collected":3355,
+"collected":1388,
 "matched":43,
 "new":2,
-"open":207,
+"open":208,
 "sources":[
 {
 "key":"worldbank",
-"count":269,
+"count":263,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "error":""
 },
 {
@@ -22,17 +22,17 @@
 },
 {
 "key":"ungm",
-"count":153,
+"count":151,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1960,
-"ok":true,
-"failed_pages":0,
-"error":""
+"count":0,
+"ok":false,
+"failed_pages":1,
+"error":"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: The read operation timed out"
 },
 {
 "key":"bahrain_tb",
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":13,
+"count":14,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -126,29 +126,32 @@
 "error":""
 }
 ],
-"errors":[],
+"errors":[
+"https://search.worldbank.org/api/v2/procnotices?format=json&rows=50&os=0&srt=submission_da: HTTP Error 503: Service Unavailable",
+"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: The read operation timed out"
+],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-01T22:29:50+00:00",
+"last_seen":"2026-12-02T00:20:06+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":193,
+"count":202,
 "ok":true,
-"failed_pages":2,
-"matched":5,
+"failed_pages":0,
+"matched":7,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1960,
-"ok":true,
-"failed_pages":0,
-"matched":10,
-"error":""
+"count":0,
+"ok":false,
+"failed_pages":1,
+"matched":0,
+"error":"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: The read operation timed out"
 },
 {
 "key":"email_alerts",
