@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-04T12:22:30+00:00",
+"last_run":"2026-12-04T14:32:16+00:00",
 "every_minutes":60,
-"collected":3329,
-"matched":45,
+"collected":3358,
+"matched":46,
 "new":2,
-"open":261,
+"open":263,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":153,
+"count":154,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":0,
+"count":28,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-04T11:25:13+00:00",
+"last_seen":"2026-12-04T14:29:44+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":11
+"snapshots":12
 },
 "channels":{
 "ntfy":true,
