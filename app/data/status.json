@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-04T18:12:01+00:00",
+"last_run":"2026-12-04T19:24:27+00:00",
 "every_minutes":60,
-"collected":3334,
-"matched":45,
+"collected":3362,
+"matched":46,
 "new":2,
-"open":267,
+"open":269,
 "sources":[
 {
 "key":"worldbank",
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":0,
+"count":28,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -108,7 +108,7 @@
 "key":"google_news",
 "count":10,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "error":""
 },
 {
@@ -126,12 +126,14 @@
 "error":""
 }
 ],
-"errors":[],
+"errors":[
+"https://news.google.com/rss/search?q=consultancy+tender+stormwater+drainage+UAE+when%3A7d&: HTTP Error 429: Too Many Requests"
+],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-04T17:23:53+00:00",
+"last_seen":"2026-12-04T19:27:37+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
