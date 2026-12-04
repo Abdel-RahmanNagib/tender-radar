@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-04T06:16:30+00:00",
+"last_run":"2026-12-04T07:50:25+00:00",
 "every_minutes":60,
-"collected":3362,
+"collected":3363,
 "matched":46,
 "new":2,
-"open":253,
+"open":255,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":153,
+"count":154,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-04T06:23:40+00:00",
+"last_seen":"2026-12-04T07:25:33+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":13
+"snapshots":12
 },
 "channels":{
 "ntfy":true,
