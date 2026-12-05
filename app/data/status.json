@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-05T17:03:46+00:00",
+"last_run":"2026-12-05T17:58:19+00:00",
 "every_minutes":60,
-"collected":3355,
-"matched":45,
+"collected":3252,
+"matched":44,
 "new":2,
-"open":303,
+"open":305,
 "sources":[
 {
 "key":"worldbank",
@@ -64,14 +64,14 @@
 },
 {
 "key":"abudhabi_adgpg",
-"count":94,
+"count":93,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"dewa_tenders",
-"count":28,
+"count":26,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -108,15 +108,15 @@
 "key":"google_news",
 "count":9,
 "ok":true,
-"failed_pages":1,
+"failed_pages":0,
 "error":""
 },
 {
 "key":"rss_feeds",
-"count":100,
-"ok":true,
-"failed_pages":0,
-"error":""
+"count":0,
+"ok":false,
+"failed_pages":1,
+"error":"https://www.afdb.org/en/projects-and-operations/procurement.xml: HTTP Error 403: Forbidden"
 },
 {
 "key":"web_pages",
@@ -127,13 +127,13 @@
 }
 ],
 "errors":[
-"https://news.google.com/rss/search?q=Ras+Al+Khaimah+consultancy+tender+when%3A7d&hl=en&gl=: HTTP Error 429: Too Many Requests"
+"https://www.afdb.org/en/projects-and-operations/procurement.xml: HTTP Error 403: Forbidden"
 ],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-05T16:25:46+00:00",
+"last_seen":"2026-12-05T17:35:34+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
