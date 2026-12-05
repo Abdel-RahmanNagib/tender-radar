@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-05T09:07:45+00:00",
+"last_run":"2026-12-05T10:09:31+00:00",
 "every_minutes":60,
 "collected":3353,
 "matched":46,
 "new":2,
-"open":289,
+"open":291,
 "sources":[
 {
 "key":"worldbank",
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-05T08:29:44+00:00",
+"last_seen":"2026-12-05T09:28:45+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
