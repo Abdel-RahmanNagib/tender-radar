@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-05T12:04:26+00:00",
+"last_run":"2026-12-05T13:21:15+00:00",
 "every_minutes":60,
-"collected":3352,
-"matched":46,
+"collected":3354,
+"matched":45,
 "new":2,
-"open":295,
+"open":297,
 "sources":[
 {
 "key":"worldbank",
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":25,
+"count":28,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":9,
+"count":8,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-05T11:34:16+00:00",
+"last_seen":"2026-12-05T13:26:07+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -144,9 +144,9 @@
 },
 {
 "key":"oman_tenderboard",
-"count":1925,
+"count":1975,
 "ok":true,
-"failed_pages":1,
+"failed_pages":0,
 "matched":11,
 "error":""
 },
