@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-05T15:59:11+00:00",
+"last_run":"2026-12-05T17:03:46+00:00",
 "every_minutes":60,
 "collected":3355,
 "matched":45,
 "new":2,
-"open":301,
+"open":303,
 "sources":[
 {
 "key":"worldbank",
@@ -108,7 +108,7 @@
 "key":"google_news",
 "count":9,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "error":""
 },
 {
@@ -126,12 +126,14 @@
 "error":""
 }
 ],
-"errors":[],
+"errors":[
+"https://news.google.com/rss/search?q=Ras+Al+Khaimah+consultancy+tender+when%3A7d&hl=en&gl=: HTTP Error 429: Too Many Requests"
+],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-05T14:39:05+00:00",
+"last_seen":"2026-12-05T16:25:46+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
