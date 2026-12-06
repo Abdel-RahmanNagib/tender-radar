@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-06T03:05:51+00:00",
+"last_run":"2026-12-06T04:13:46+00:00",
 "every_minutes":60,
-"collected":3352,
-"matched":46,
+"collected":3323,
+"matched":45,
 "new":2,
-"open":321,
+"open":323,
 "sources":[
 {
 "key":"worldbank",
@@ -15,7 +15,7 @@
 },
 {
 "key":"etimad",
-"count":196,
+"count":195,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -64,14 +64,14 @@
 },
 {
 "key":"abudhabi_adgpg",
-"count":93,
+"count":92,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"dewa_tenders",
-"count":28,
+"count":0,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":7,
+"count":8,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,7 +131,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-06T02:22:56+00:00",
+"last_seen":"2026-12-06T03:22:58+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -144,7 +144,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":1975,
+"count":1978,
 "ok":true,
 "failed_pages":0,
 "matched":11,
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":11
+"snapshots":12
 },
 "channels":{
 "ntfy":true,
