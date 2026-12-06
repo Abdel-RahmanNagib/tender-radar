@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-06T05:21:31+00:00",
+"last_run":"2026-12-06T07:28:50+00:00",
 "every_minutes":60,
-"collected":1373,
-"matched":46,
+"collected":3329,
+"matched":45,
 "new":2,
-"open":325,
+"open":327,
 "sources":[
 {
 "key":"worldbank",
@@ -29,10 +29,10 @@
 },
 {
 "key":"oman_tenderboard",
-"count":0,
-"ok":false,
-"failed_pages":1,
-"error":"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: <urlopen error timed out>"
+"count":1956,
+"ok":true,
+"failed_pages":0,
+"error":""
 },
 {
 "key":"bahrain_tb",
@@ -57,7 +57,7 @@
 },
 {
 "key":"dubai_esupply",
-"count":186,
+"count":185,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":9,
+"count":10,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -126,19 +126,17 @@
 "error":""
 }
 ],
-"errors":[
-"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: <urlopen error timed out>"
-],
+"errors":[],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-06T05:20:28+00:00",
+"last_seen":"2026-12-06T07:27:06+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":198,
+"count":200,
 "ok":true,
 "failed_pages":0,
 "matched":8,
@@ -146,11 +144,11 @@
 },
 {
 "key":"oman_tenderboard",
-"count":0,
-"ok":false,
-"failed_pages":1,
-"matched":0,
-"error":"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a p"
+"count":1955,
+"ok":true,
+"failed_pages":0,
+"matched":11,
+"error":""
 },
 {
 "key":"email_alerts",
@@ -161,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":13
+"snapshots":12
 },
 "channels":{
 "ntfy":true,
