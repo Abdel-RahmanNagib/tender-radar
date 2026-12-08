@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-08T22:10:17+00:00",
+"last_run":"2026-12-08T23:15:10+00:00",
 "every_minutes":60,
 "collected":3300,
 "matched":46,
 "new":2,
-"open":407,
+"open":409,
 "sources":[
 {
 "key":"worldbank",
@@ -108,7 +108,7 @@
 "key":"google_news",
 "count":11,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "error":""
 },
 {
@@ -126,7 +126,9 @@
 "error":""
 }
 ],
-"errors":[],
+"errors":[
+"https://news.google.com/rss/search?q=consultancy+tender+stormwater+drainage+UAE+when%3A7d&: HTTP Error 429: Too Many Requests"
+],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
@@ -159,7 +161,7 @@
 "error":""
 }
 ],
-"snapshots":7
+"snapshots":6
 },
 "channels":{
 "ntfy":true,
