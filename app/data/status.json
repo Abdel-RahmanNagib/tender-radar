@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-07T22:19:56+00:00",
+"last_run":"2026-12-08T01:06:07+00:00",
 "every_minutes":60,
-"collected":3196,
-"matched":47,
+"collected":3291,
+"matched":46,
 "new":2,
-"open":382,
+"open":380,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":154,
+"count":152,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -43,7 +43,7 @@
 },
 {
 "key":"ebrd_ecepp",
-"count":2,
+"count":0,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":28,
+"count":26,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,17 +106,17 @@
 },
 {
 "key":"google_news",
-"count":10,
+"count":11,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"rss_feeds",
-"count":0,
-"ok":false,
-"failed_pages":1,
-"error":"https://www.afdb.org/en/projects-and-operations/procurement.xml: HTTP Error 403: Forbidden"
+"count":100,
+"ok":true,
+"failed_pages":0,
+"error":""
 },
 {
 "key":"web_pages",
@@ -126,14 +126,12 @@
 "error":""
 }
 ],
-"errors":[
-"https://www.afdb.org/en/projects-and-operations/procurement.xml: HTTP Error 403: Forbidden"
-],
+"errors":[],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-07T22:23:17+00:00",
+"last_seen":"2026-12-08T00:24:03+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -141,7 +139,7 @@
 "count":196,
 "ok":true,
 "failed_pages":0,
-"matched":9,
+"matched":8,
 "error":""
 },
 {
