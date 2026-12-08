@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-08T21:05:32+00:00",
+"last_run":"2026-12-08T22:10:17+00:00",
 "every_minutes":60,
-"collected":3302,
-"matched":47,
+"collected":3300,
+"matched":46,
 "new":2,
-"open":405,
+"open":407,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":155,
+"count":154,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":12,
+"count":11,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":8
+"snapshots":7
 },
 "channels":{
 "ntfy":true,
