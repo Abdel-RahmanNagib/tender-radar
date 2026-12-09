@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-09T15:54:42+00:00",
+"last_run":"2026-12-09T17:45:05+00:00",
 "every_minutes":60,
-"collected":3261,
-"matched":47,
+"collected":3263,
+"matched":45,
 "new":2,
-"open":426,
+"open":428,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":153,
+"count":152,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -99,16 +99,16 @@
 },
 {
 "key":"pc_relay",
-"count":19,
+"count":17,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"google_news",
-"count":7,
+"count":12,
 "ok":true,
-"failed_pages":2,
+"failed_pages":0,
 "error":""
 },
 {
@@ -126,10 +126,7 @@
 "error":""
 }
 ],
-"errors":[
-"https://news.google.com/rss/search?q=ADNOC+consultancy+tender+when%3A7d&hl=en&gl=AE&ceid=A: HTTP Error 429: Too Many Requests",
-"https://news.google.com/rss/search?q=Etihad+Water+and+Electricity+tender+when%3A7d&hl=en&g: HTTP Error 429: Too Many Requests"
-],
+"errors":[],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
@@ -162,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":6
+"snapshots":5
 },
 "channels":{
 "ntfy":true,
