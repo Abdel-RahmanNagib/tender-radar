@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-09T00:18:22+00:00",
+"last_run":"2026-12-09T02:28:35+00:00",
 "every_minutes":60,
-"collected":3229,
+"collected":3231,
 "matched":46,
 "new":2,
-"open":411,
+"open":413,
 "sources":[
 {
 "key":"worldbank",
@@ -29,7 +29,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":1919,
+"count":1922,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":11,
+"count":10,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":4
+"snapshots":2
 },
 "channels":{
 "ntfy":true,
