@@ -1,8 +1,675 @@
 {
-"generated":"2026-12-10T10:21:01+00:00",
+"generated":"2026-12-10T12:46:13+00:00",
 "office":"CEC Egypt – Delta Office – Infrastructure",
-"count":455,
+"count":458,
 "tenders":[
+{
+"id":"wb-9453211eeb",
+"uid":"wb:OP00486180",
+"first_seen":"2026-12-10T12:46:13+00:00",
+"updated":"2026-12-10T12:46:13+00:00",
+"source_key":"worldbank",
+"source":"البنك الدولي",
+"kind":"eoi",
+"notice_type":"Request for Expression of Interest",
+"notice_type_ar":"طلب إبداء اهتمام (EOI)",
+"title":"Consultancy Services for PFM Professionalization",
+"is_arabic":false,
+"summary":"Syria Public Financial Management Capacity Strengthening Project",
+"country":"Syria",
+"country_ar":"سوريا",
+"flag":"🇸🇾",
+"client":"Ministry of Finance",
+"reference":"SY-MOF-584095-CS-QCBS",
+"published":"2026-12-09",
+"deadline":"2026-12-30",
+"deadline_time":"17:00",
+"inquiry_deadline":null,
+"opening_date":null,
+"method":"Quality And Cost-Based Selection",
+"method_ar":"الاختيار على أساس الجودة والتكلفة (QCBS)",
+"activity":"",
+"funding":"البنك الدولي – مشروع P512516",
+"booklet_price":"",
+"guarantee":"",
+"contract_duration":"",
+"match":{
+"level":"medium",
+"level_ar":"مناسب",
+"score":10,
+"disciplines":[
+"الطرق والتصميم الهندسي",
+"المرافق والبنية التحتية"
+],
+"ids":[
+"roads",
+"utilities"
+]
+},
+"dates":[
+{
+"label":"تاريخ النشر",
+"date":"2026-12-09",
+"date_ar":"الأربعاء 9 ديسمبر 2026",
+"kind":"published",
+"time":""
+},
+{
+"label":"آخر موعد للتقديم",
+"date":"2026-12-30",
+"date_ar":"الأربعاء 30 ديسمبر 2026",
+"kind":"deadline",
+"time":"17:00"
+}
+],
+"contacts":[
+{
+"title":"جهة التعاقد – للاستفسار عن المشروع",
+"name":"Nidal Al Cheikh Kassem",
+"org":"Ministry of Finance",
+"emails":[
+"n.c.kassem@gmail.com",
+"syriapfmprocurement@gmail.com"
+],
+"phones":[
+{
+"display":"+971551531592",
+"tel":"+971551531592",
+"whatsapp":"971551531592"
+}
+],
+"address":"Al-Mazraah \nDamascus\nSyria",
+"website":"https://syria-report.com/decree-establishes-accountancy-and-audit-council/"
+}
+],
+"inquiry_how":"أرسلوا الاستفسار كتابةً بالإيميل لجهة التواصل واذكروا الرقم المرجعي.",
+"documents":[
+{
+"title":"خطاب إبداء الاهتمام",
+"detail":"موقّع ومختوم من المفوَّض بالتوقيع، موجّه لجهة التواصل، ويذكر اسم المهمة ورقمها المرجعي.",
+"from_notice":false
+},
+{
+"title":"الملف التعريفي للمكتب",
+"detail":"سنة التأسيس، الفروع، عدد المهندسين، التخصصات، والبرامج المستخدمة.",
+"from_notice":false
+},
+{
+"title":"جدول المشاريع المماثلة",
+"detail":"آخر 10 سنوات: اسم المشروع، العميل، الدولة، القيمة، المدة، ونطاق عملكم تحديداً.",
+"from_notice":false
+},
+{
+"title":"شهادات إنجاز أو خطابات العملاء",
+"detail":"لأهم المشاريع المماثلة إن وُجدت.",
+"from_notice":false
+},
+{
+"title":"المستندات القانونية",
+"detail":"السجل التجاري أو ترخيص المكتب الاستشاري، وشهادة القيد بنقابة المهندسين أو الهيئة المختصة.",
+"from_notice":false
+},
+{
+"title":"القدرات الفنية والإدارية",
+"detail":"الهيكل التنظيمي، عدد الفنيين، البرامج (Civil 3D، InfoWorks/SWMM، HEC-RAS، WaterGEMS، BIM)، وشهادات ISO إن وُجدت.",
+"from_notice":false
+},
+{
+"title":"خطاب التحالف أو الاستشاري الفرعي",
+"detail":"فقط إذا ستتقدمون مع شريك: يحدد الشريك ونوع الشراكة (JV أو Sub-consultant).",
+"from_notice":true
+},
+{
+"title":"إقرار الأهلية وعدم تعارض المصالح",
+"detail":"حسب قواعد الجهة الممولة.",
+"from_notice":false
+}
+],
+"conditions":[
+"The program will strengthen the competencies of PFM practitioners, support recognition of qualifications within public-sector career structures, and build sustainable national capacity to deliver professional PFM education and training.",
+"Designing and delivering a tailored PFM in Syria Certificate in Arabic, together with Arabic-language audit and assurance training, particularly performance audit.",
+"The Ministry of Finance now invites eligible consulting firms (“Consultants”) to indicate their interest in providing the Services.",
+"Interested Consultants should provide information demonstrating that they have the required qualifications and relevant experience to perform the Services.",
+"General experience: The firm must have been in business for a minimum of 10 years operating in the field of public-sector consultancy services to Professional Accountancy Organizations (PAOs).",
+"Specific experience: The firm must have successfully completed at least two similar assignments during the last five years.",
+"Similar assignments include development of a PFM Competency Framework, a country-specific PFM curriculum, a PFM Scheme of Service, and delivery of a digital learning platform.",
+"Additional relevant experience: Experience of successful delivery in a fragile-country environment will be an added advantage."
+],
+"doc_note":"حسب الإعلان: السير الذاتية للخبراء لا تُقيَّم في مرحلة القائمة المختصرة — تُطلب لاحقاً في مرحلة العروض.",
+"submission_line":"طريقة التسليم كما وردت في الإعلان: «Expressions of interest must be delivered in written form by e-mail (syriapfmprocurement@gmail.com) by 30 December 2026 at 5PM, Damascus local time» – الإيميل: n.c.kassem@gmail.com",
+"steps":[
+{
+"title":"اقرأ الإعلان وطابق شروط القائمة المختصرة مع خبراتكم",
+"detail":"الشروط مذكورة في تبويب «الأوراق». لو ينقصكم شرط خبرة، فكّروا في تحالف أو استشاري فرعي.",
+"due":"2026-12-10",
+"due_ar":"الخميس 10 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"اطلب الشروط المرجعية (ToR) إن لم تكن مرفقة",
+"detail":"استخدم الإيميل الجاهز في تبويب «التواصل».",
+"due":"2026-12-12",
+"due_ar":"السبت 12 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"قرّروا طريقة التقديم: منفردين أم بتحالف",
+"detail":"واطلبوا خطاب النوايا من الشريك مبكراً.",
+"due":"2026-12-16",
+"due_ar":"الأربعاء 16 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"أرسلوا أي استفسار مكتوب",
+"detail":"يُفضّل قبل الموعد النهائي بـ 10 أيام على الأقل. استخدم الإيميل الجاهز في تبويب «التواصل».",
+"due":"2026-12-20",
+"due_ar":"الأحد 20 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"جهّزوا ملف إبداء الاهتمام",
+"detail":"حسب قائمة «الأوراق المطلوبة».",
+"due":"2026-12-25",
+"due_ar":"الجمعة 25 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"مراجعة نهائية وتوقيع الخطاب",
+"detail":"تأكدوا من الرقم المرجعي واسم المهمة في الخطاب.",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"أرسلوا الملف قبل الموعد بيوم على الأقل",
+"detail":"طريقة التسليم كما وردت في الإعلان: «Expressions of interest must be delivered in written form by e-mail (syriapfmprocurement@gmail.com) by 30 December 2026 at 5PM, Damascus local time» – الإيميل: n.c.kassem@gmail.com. احتفظوا بإثبات الإرسال (رد آلي أو إيصال).",
+"due":"2026-12-29",
+"due_ar":"الثلاثاء 29 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"تابعوا إعلان القائمة المختصرة",
+"detail":"عند اختياركم تصلكم دعوة لتقديم العرض الفني والمالي (RFP).",
+"due":null,
+"due_ar":"بعد الموعد النهائي",
+"after_deadline":true
+}
+],
+"links":[
+{
+"label":"فتح الإعلان الرسمي",
+"url":"https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486180"
+},
+{
+"label":"صفحة المشروع الممول",
+"url":"https://projects.worldbank.org/en/projects-operations/project-detail/P512516"
+}
+],
+"excerpt":"REQUEST FOR EXPRESSIONS OF INTEREST\n(CONSULTING SERVICES – FIRMS SELECTION)\nSYRIAN ARAB REPUBLIC\nSyria Public Financial Management Capacity Strengthening Project\nProject ID: P512516\nLoan No./Credit No./Grant No.: E6410-SY\nAssignment Title: Consultancy on PFM Professionalization\nReference No. (as per Procurement Plan): SY-MOF-584095-CS-QCBS\nThe Syrian Arab Republic has received financing from the World Bank toward the cost of the Syria Public Financial Management Capacity Strengthening Project and intends to apply part of the proceeds for Consulting services for PFM professionalization.\nThe consulting services (“the Services”) comprise technical assistance to the Ministry of Finance to establish a sustainable public financial management (PFM) professionalization program. The program will strengthen the competencies of PFM practitioners, support recognition of qualifications within public-sector career structures, and build sustainable national capacity to deliver professional PFM education and training.\nThe Services include:\nPreparing a PFM Competency Framework based on job analysis, conducting a Training Needs Assessment for the central finance agencies identified in the ToR, and developing a PFM Professionalization Strategy with a structured pilot before wider rollout.\nDeveloping a PFM Scheme of Service and recommendations for integrating PFM qualifications and certification levels into government human resource management and promotion arrangements.\nDesigning and delivering a tailored PFM in Syria Certificate in Arabic, together with Arabic-language audit and assurance training, particularly performance audit. Content will reflect Syria’s applicable legal framework, international standards and a whole-system approach to PFM, including climate-responsive PFM.\nDesigning a self-paced, web-based PFM for Managers Program and producing teaching and learning materials, including video lectures, manuals, presentations, case studies, quizzes and assessments.\nDeveloping a student management and learning platform hosted on government infrastructure to support registration, learning management, competency assessment, examinations, certification and reporting.\nBuilding sustainable training capacity through Training of Trainers for the Financial Skills Academy at the Ministry of Finance, mentoring and on-the-job learning, and transparent participant-selection arrangements.\nPreparing an Institutional Development Plan for the Association of Syrian Certified Accountants ",
+"notes":[]
+},
+{
+"id":"bh-cc55954975",
+"uid":"bh:236057120",
+"first_seen":"2026-12-10T12:46:13+00:00",
+"updated":"2026-12-10T12:46:13+00:00",
+"source_key":"bahrain_tb",
+"source":"مجلس المناقصات والمزايدات – البحرين",
+"kind":"rfp",
+"notice_type":"External",
+"notice_type_ar":"External",
+"title":"PRE & POST Contract Engineering Consultancy Services For The Renovation and Refurbishment of Staff Accommodation at University of Bahrain Sakhir Campus",
+"is_arabic":false,
+"summary":"Tender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating …",
+"country":"Bahrain",
+"country_ar":"البحرين",
+"flag":"🇧🇭",
+"client":"University of Bahrain",
+"reference":"UOBP/8/2026",
+"published":"2026-11-24",
+"deadline":"2027-01-06",
+"deadline_time":"",
+"inquiry_deadline":null,
+"opening_date":null,
+"method":"",
+"method_ar":"",
+"activity":"",
+"funding":"",
+"booklet_price":"",
+"guarantee":"",
+"contract_duration":"",
+"match":{
+"level":"low",
+"level_ar":"محتمل",
+"score":6,
+"disciplines":[
+"تصميم هندسي مدني عام"
+],
+"ids":[
+"civil_general"
+]
+},
+"dates":[
+{
+"label":"تاريخ النشر",
+"date":"2026-11-24",
+"date_ar":"الثلاثاء 24 نوفمبر 2026",
+"kind":"published",
+"time":""
+},
+{
+"label":"آخر موعد للتقديم",
+"date":"2027-01-06",
+"date_ar":"الأربعاء 6 يناير 2027",
+"kind":"deadline",
+"time":""
+}
+],
+"contacts":[
+{
+"title":"جهة التعاقد – للاستفسار عن المشروع",
+"name":"",
+"org":"University of Bahrain",
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"phones":[
+{
+"display":"+97317566666",
+"tel":"+97317566666",
+"whatsapp":""
+},
+{
+"display":"+973 1758 7855",
+"tel":"+97317587855",
+"whatsapp":""
+}
+],
+"address":"",
+"website":"https://etendering.tenderboard.gov.bh"
+},
+{
+"title":"مجلس المناقصات والمزايدات – البحرين (الدعم الفني)",
+"phones":[
+{
+"display":"+973 1756 6666",
+"tel":"+97317566666",
+"whatsapp":""
+}
+],
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"website":"https://etendering.tenderboard.gov.bh",
+"hours":"الأحد–الأربعاء 7:00–14:15، الخميس 7:00–14:00",
+"source":"بوابة المناقصات الإلكترونية – البحرين",
+"kind":"support"
+}
+],
+"inquiry_how":"الاستفسارات كتابةً لجهة التواصل قبل الموعد المحدد في وثائق الطرح.",
+"documents":[
+{
+"title":"وثائق الطرح (الكراسة / RFP)",
+"detail":"تنزيلها أو شراؤها من الجهة أو البوابة، والاحتفاظ بإيصال الشراء.",
+"from_notice":false
+},
+{
+"title":"العرض الفني",
+"detail":"فهم المهمة، المنهجية وخطة العمل، البرنامج الزمني، والهيكل التنظيمي للفريق.",
+"from_notice":false
+},
+{
+"title":"السير الذاتية للخبراء الرئيسيين",
+"detail":"موقّعة، مع خطابات التفرغ والالتزام.",
+"from_notice":false
+},
+{
+"title":"جدول المشاريع المماثلة وشهادات العملاء",
+"detail":"مرتبطة بنطاق المهمة.",
+"from_notice":false
+},
+{
+"title":"العرض المالي",
+"detail":"في ملف أو مظروف منفصل حسب نموذج الجهة.",
+"from_notice":false
+},
+{
+"title":"ضمان العطاء / الضمان الابتدائي",
+"detail":"إذا نصّت عليه الوثائق — ابدأ إجراءات البنك مبكراً.",
+"from_notice":false
+},
+{
+"title":"المستندات القانونية وتفويض التوقيع",
+"detail":"السجل التجاري، الترخيص، شهادة القيد، وتوكيل المفوَّض بالتوقيع.",
+"from_notice":true
+}
+],
+"conditions":[
+".يجب ألا تتضمن العروض الفنية السعر أو أي شيء يتعلق به، وإلا سوف يتم استبعاد العطاء",
+"Firms that do not meet these minimum requirements will be disqualified:",
+"يجب أن تكون الشركة استشارية هندسية مؤهلة مسبقاً ومرخصة من قِبل \"مجلس تنظيم مزاولة المهن الهندسية\" (CRPEP) ضمن الفئة (أ) أو (ب) أو (ج).",
+"وتُعتبر الشركة مستوفية للشروط تماماً إذا كانت حاصلة على ترخيص تأهيل مسبق ضمن الفئة المذكورة في إعلان المناقصة، على أن يكون هذا الترخيص سارياً يوم نشر المناقصة",
+"For Two-envelope tenders, bidders, are requested to attach the initial bond as stated above and it must be included within the technical bid.",
+"The initial bond should be in the form of a Certified Cheque, Bank Guarantee, Insurance Policy or Bank Transfer (or as specified in the Tender Documents) valid for the duration specified above.",
+"If the bidder chooses to submit the initial bond in the form of a Bank transfer, the guarantee amount must be provided as a fixed amount mentioned and not as a percentage of the bid value.",
+"Small and Medium Enterprises (SMEs)are eligible to obtain 10% preference in the financial evaluation stage when participating in tenders, and in auctions related to service facilities within government entities premises, however this shall not apply to tenders of a special nature."
+],
+"doc_note":"",
+"submission_line":"",
+"steps":[
+{
+"title":"اقرأ الإعلان وتأكد من الأهلية",
+"detail":"",
+"due":"2026-12-10",
+"due_ar":"الخميس 10 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"احصلوا على وثائق الطرح",
+"detail":"من الجهة أو البوابة المذكورة.",
+"due":"2026-12-12",
+"due_ar":"السبت 12 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"سجّلوا في الاجتماع التمهيدي أو زيارة الموقع (إن وُجدت)",
+"detail":"المواعيد في وثائق الطرح.",
+"due":null,
+"due_ar":"حسب الوثائق",
+"after_deadline":false
+},
+{
+"title":"أرسلوا الاستفسارات قبل موعدها",
+"detail":"استخدم الإيميل الجاهز في تبويب «التواصل».",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"اطلبوا الضمان الابتدائي من البنك (إن طُلب)",
+"detail":"",
+"due":"2026-12-30",
+"due_ar":"الأربعاء 30 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض الفني والسير الذاتية",
+"detail":"",
+"due":"2027-01-01",
+"due_ar":"الجمعة 1 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض المالي (منفصل)",
+"detail":"",
+"due":"2027-01-02",
+"due_ar":"السبت 2 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"مراجعة نهائية: التوقيعات والأختام والترقيم",
+"detail":"",
+"due":"2027-01-04",
+"due_ar":"الاثنين 4 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"قدّموا العرض قبل الموعد",
+"detail":"بالطريقة المحددة في الإعلان (إيميل أو بوابة أو تسليم باليد).",
+"due":"2027-01-05",
+"due_ar":"الثلاثاء 5 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"احضروا فتح المظاريف وتابعوا التقييم",
+"detail":"",
+"due":null,
+"due_ar":"بعد الموعد النهائي",
+"after_deadline":true
+}
+],
+"links":[
+{
+"label":"فتح الإعلان الرسمي",
+"url":"https://www.tenderboard.gov.bh/TenderDetails/?id=589%2f2026%2fBTB+(UOBP%2f8%2f2026)"
+}
+],
+"excerpt":"PRE & POST Contract Engineering Consultancy Services For The Renovation and Refurbishment of Staff Accommodation at University of Bahrain Sakhir Campus | University of Bahrain\nTender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\neTendering Login\nCreate an Account in eTendering\nعربي\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\nSearch\nTender Details\nHome\nTender Details\nPRE & POST Contract Engineering Consultancy Services For The Renovation and Refurbishment of Staff Accommodation at University of Bahrain Sakhir Campus\nTender Number: 589/2026/BTB (UOBP/8/2026)\nPA Ref Number: UOBP/8/2026\nTender Description\nThe University of Bahrain invites proposals for comprehensive Pre and Post Contract Engineering Consultancy Services for the major renovation and refurbishment of staff accommodation facilities at the Sakhir Campus The scope covers condition assessment detailed technical specifications Bill of Quantities tender documentation as well as fulltime construction supervision and contract administration during the execution phase\nIssued by\nUniversity of Bahrain\nInternal/External\nExternal\nInvitation Method\nPublic (LOCAL GCC)\nClassification/CPV Codes\n-->\n45000000-7 - Construction work\n-->\nInitial Bond\nBD 100\nBid Validity / Initial Bond Validity Period (Days)\n18",
+"notes":[]
+},
+{
+"id":"bh-422c5e8713",
+"uid":"bh:236057756",
+"first_seen":"2026-12-10T12:46:13+00:00",
+"updated":"2026-12-10T12:46:13+00:00",
+"source_key":"bahrain_tb",
+"source":"مجلس المناقصات والمزايدات – البحرين",
+"kind":"rfp",
+"notice_type":"External",
+"notice_type_ar":"External",
+"title":"Provision of Engineering Design and Drafting Services",
+"is_arabic":false,
+"summary":"Tender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating …",
+"country":"Bahrain",
+"country_ar":"البحرين",
+"flag":"🇧🇭",
+"client":"Bapco Refining",
+"reference":"BE2630000506",
+"published":"2026-11-23",
+"deadline":"2027-01-06",
+"deadline_time":"",
+"inquiry_deadline":null,
+"opening_date":null,
+"method":"",
+"method_ar":"",
+"activity":"",
+"funding":"",
+"booklet_price":"",
+"guarantee":"",
+"contract_duration":"",
+"match":{
+"level":"low",
+"level_ar":"محتمل",
+"score":6,
+"disciplines":[
+"تصميم هندسي مدني عام"
+],
+"ids":[
+"civil_general"
+]
+},
+"dates":[
+{
+"label":"تاريخ النشر",
+"date":"2026-11-23",
+"date_ar":"الاثنين 23 نوفمبر 2026",
+"kind":"published",
+"time":""
+},
+{
+"label":"آخر موعد للتقديم",
+"date":"2027-01-06",
+"date_ar":"الأربعاء 6 يناير 2027",
+"kind":"deadline",
+"time":""
+}
+],
+"contacts":[
+{
+"title":"جهة التعاقد – للاستفسار عن المشروع",
+"name":"",
+"org":"Bapco Refining",
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"phones":[
+{
+"display":"+97317566666",
+"tel":"+97317566666",
+"whatsapp":""
+},
+{
+"display":"+973 1758 7855",
+"tel":"+97317587855",
+"whatsapp":""
+}
+],
+"address":"",
+"website":"https://etendering.tenderboard.gov.bh"
+},
+{
+"title":"مجلس المناقصات والمزايدات – البحرين (الدعم الفني)",
+"phones":[
+{
+"display":"+973 1756 6666",
+"tel":"+97317566666",
+"whatsapp":""
+}
+],
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"website":"https://etendering.tenderboard.gov.bh",
+"hours":"الأحد–الأربعاء 7:00–14:15، الخميس 7:00–14:00",
+"source":"بوابة المناقصات الإلكترونية – البحرين",
+"kind":"support"
+}
+],
+"inquiry_how":"الاستفسارات كتابةً لجهة التواصل قبل الموعد المحدد في وثائق الطرح.",
+"documents":[
+{
+"title":"وثائق الطرح (الكراسة / RFP)",
+"detail":"تنزيلها أو شراؤها من الجهة أو البوابة، والاحتفاظ بإيصال الشراء.",
+"from_notice":false
+},
+{
+"title":"العرض الفني",
+"detail":"فهم المهمة، المنهجية وخطة العمل، البرنامج الزمني، والهيكل التنظيمي للفريق.",
+"from_notice":false
+},
+{
+"title":"السير الذاتية للخبراء الرئيسيين",
+"detail":"موقّعة، مع خطابات التفرغ والالتزام.",
+"from_notice":false
+},
+{
+"title":"جدول المشاريع المماثلة وشهادات العملاء",
+"detail":"مرتبطة بنطاق المهمة.",
+"from_notice":false
+},
+{
+"title":"العرض المالي",
+"detail":"في ملف أو مظروف منفصل حسب نموذج الجهة.",
+"from_notice":false
+},
+{
+"title":"ضمان العطاء / الضمان الابتدائي",
+"detail":"إذا نصّت عليه الوثائق — ابدأ إجراءات البنك مبكراً.",
+"from_notice":false
+},
+{
+"title":"المستندات القانونية وتفويض التوقيع",
+"detail":"السجل التجاري، الترخيص، شهادة القيد، وتوكيل المفوَّض بالتوقيع.",
+"from_notice":true
+}
+],
+"conditions":[
+"The scope of services consists of the provision of Mechanical, Electrical, Civil and Structural Engineering Designer Services at Bapco Refining Offices and from the Contractor Office as and when required during the term of contract.",
+"KeyQualification and Evaluation criteria",
+"MandatoryCriteria: The Biddershall provide the following details along with documentary evidence.",
+"Only thebids complying with all Mandatory Criteria will be considered for technicaland commercial evaluation.",
+"The Bidder shall have a minimum offive (5) years of experience in providing Engineering Design & DraftingServices in Oil & Gas, Refining, Petrochemical, LNG, Power, or similarindustrial facilities.",
+"The Biddershall submit details of Engineering Design & Drafting Services executedduring the last five (5) years in Oil & Gas, Refining, Petrochemical,LNG, Power, or similar industrial facilities.",
+"The submitted information shalldemonstrate the Bidder's capability in providing Mechanical, Electrical,Civil & Structural Design & Drafting Services, SmartPlant 3D (S3D),SmartPlant P&ID (SPID), SmartPlant Electrical (SPEL), SmartPlantFoundation (SPF) support, Document Control Services, and As-BuiltDocumentation, for evaluation by the Company.",
+"TheBidder shall provide a Formal Commitment Letter confirming that the required manpower meeting thespecified qualification and experience requirements shall be made availableupon Contract Award as and when requested by the Company and/or submit details of currently available personnel in Appendix C ."
+],
+"doc_note":"",
+"submission_line":"",
+"steps":[
+{
+"title":"اقرأ الإعلان وتأكد من الأهلية",
+"detail":"",
+"due":"2026-12-10",
+"due_ar":"الخميس 10 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"احصلوا على وثائق الطرح",
+"detail":"من الجهة أو البوابة المذكورة.",
+"due":"2026-12-12",
+"due_ar":"السبت 12 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"سجّلوا في الاجتماع التمهيدي أو زيارة الموقع (إن وُجدت)",
+"detail":"المواعيد في وثائق الطرح.",
+"due":null,
+"due_ar":"حسب الوثائق",
+"after_deadline":false
+},
+{
+"title":"أرسلوا الاستفسارات قبل موعدها",
+"detail":"استخدم الإيميل الجاهز في تبويب «التواصل».",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"اطلبوا الضمان الابتدائي من البنك (إن طُلب)",
+"detail":"",
+"due":"2026-12-30",
+"due_ar":"الأربعاء 30 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض الفني والسير الذاتية",
+"detail":"",
+"due":"2027-01-01",
+"due_ar":"الجمعة 1 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض المالي (منفصل)",
+"detail":"",
+"due":"2027-01-02",
+"due_ar":"السبت 2 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"مراجعة نهائية: التوقيعات والأختام والترقيم",
+"detail":"",
+"due":"2027-01-04",
+"due_ar":"الاثنين 4 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"قدّموا العرض قبل الموعد",
+"detail":"بالطريقة المحددة في الإعلان (إيميل أو بوابة أو تسليم باليد).",
+"due":"2027-01-05",
+"due_ar":"الثلاثاء 5 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"احضروا فتح المظاريف وتابعوا التقييم",
+"detail":"",
+"due":null,
+"due_ar":"بعد الموعد النهائي",
+"after_deadline":true
+}
+],
+"links":[
+{
+"label":"فتح الإعلان الرسمي",
+"url":"https://www.tenderboard.gov.bh/TenderDetails/?id=580%2f2026%2fBTB+(BE2630000506)"
+}
+],
+"excerpt":"Provision of Engineering Design and Drafting Services | Bapco Refining\nTender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\neTendering Login\nCreate an Account in eTendering\nعربي\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\nSearch\nTender Details\nHome\nTender Details\nProvision of Engineering Design and Drafting Services\nTender Number: 580/2026/BTB (BE2630000506)\nPA Ref Number: BE2630000506\nTender Description\nThe scope of services consists of the provision of Mechanical, Electrical, Civil and Structural Engineering Designer Services at Bapco Refining Offices and from the Contractor Office as and when required during the term of contract. The scope includes establishing drafting workspaces and coordination protocols between Bapco Refining and Contractors, organize drafting data sources, drawing templates and standards for Mechanical, Electrical and Civil and Structural engineering disciplines. Coordinate access to legacy drawings and documents for reference and updates. Ensure drafting software and tools are configured to meet project requirements.\nIssued by\nBapco Refining\nInternal/External\nExternal\nInvitation Method\nPublic (LOCAL GCC)\nClassification/CPV Codes\n-->\n76000000-3 - Services related to the oil and gas industry\n-->\nInitial Bond\nBD 5000\nBid Valid",
+"notes":[]
+},
 {
 "id":"bh-774d5f960d",
 "uid":"bh:236040791",
