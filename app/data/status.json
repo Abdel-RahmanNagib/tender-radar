@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-10T16:50:30+00:00",
+"last_run":"2026-12-10T18:39:41+00:00",
 "every_minutes":60,
-"collected":3228,
-"matched":47,
+"collected":3264,
+"matched":49,
 "new":2,
-"open":451,
+"open":453,
 "sources":[
 {
 "key":"worldbank",
@@ -15,7 +15,7 @@
 },
 {
 "key":"etimad",
-"count":200,
+"count":201,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -50,7 +50,7 @@
 },
 {
 "key":"uae_mof",
-"count":52,
+"count":53,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":0,
+"count":32,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":11,
+"count":13,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,16 +131,16 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-10T16:43:06+00:00",
+"last_seen":"2026-12-10T17:36:45+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":143,
-"ok":true,
-"failed_pages":5,
-"matched":6,
-"error":""
+"count":0,
+"ok":false,
+"failed_pages":2,
+"matched":0,
+"error":"https://monaqasat.mof.gov.qa/TendersOnlineServices/SearchTenders/1: curl exit 28, HTTP 000 curl: (28) Connection timed out after 60013 milliseconds"
 },
 {
 "key":"oman_tenderboard",
