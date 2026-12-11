@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-10T22:30:14+00:00",
+"last_run":"2026-12-11T00:20:44+00:00",
 "every_minutes":60,
-"collected":3268,
-"matched":49,
+"collected":3063,
+"matched":46,
 "new":2,
-"open":457,
+"open":459,
 "sources":[
 {
 "key":"worldbank",
@@ -15,14 +15,14 @@
 },
 {
 "key":"etimad",
-"count":201,
-"ok":true,
-"failed_pages":0,
-"error":""
+"count":0,
+"ok":false,
+"failed_pages":2,
+"error":"https://tenders.etimad.sa/Tender/AllSupplierTendersForVisitorAsync?IsSearch=true&SortDirec: <urlopen error timed out>"
 },
 {
 "key":"ungm",
-"count":155,
+"count":153,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":29,
+"count":27,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -126,20 +126,23 @@
 "error":""
 }
 ],
-"errors":[],
+"errors":[
+"https://tenders.etimad.sa/Tender/AllSupplierTendersForVisitorAsync?IsSearch=true&SortDirec: <urlopen error timed out>",
+"https://tenders.etimad.sa/Tender/AllSupplierTendersForVisitorAsync?IsSearch=true&SortDirec: <urlopen error timed out>"
+],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-10T20:37:42+00:00",
+"last_seen":"2026-12-10T23:37:05+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":159,
+"count":96,
 "ok":true,
-"failed_pages":2,
-"matched":7,
+"failed_pages":4,
+"matched":5,
 "error":""
 },
 {
@@ -159,7 +162,7 @@
 "error":""
 }
 ],
-"snapshots":8
+"snapshots":9
 },
 "channels":{
 "ntfy":true,
