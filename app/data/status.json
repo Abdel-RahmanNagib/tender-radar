@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-12T11:22:02+00:00",
+"last_run":"2026-12-12T13:36:33+00:00",
 "every_minutes":60,
-"collected":3259,
+"collected":3258,
 "matched":49,
 "new":2,
-"open":495,
+"open":497,
 "sources":[
 {
 "key":"worldbank",
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":14,
+"count":13,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,23 +131,23 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-12T10:32:50+00:00",
+"last_seen":"2026-12-12T12:42:24+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":0,
-"ok":false,
-"failed_pages":2,
-"matched":0,
-"error":"https://monaqasat.mof.gov.qa/TendersOnlineServices/SearchTenders/1: curl exit 28, HTTP 000 curl: (28) Connection timed out after 60006 milliseconds"
+"count":153,
+"ok":true,
+"failed_pages":3,
+"matched":9,
+"error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1861,
+"count":1958,
 "ok":true,
-"failed_pages":2,
-"matched":9,
+"failed_pages":0,
+"matched":10,
 "error":""
 },
 {
@@ -159,7 +159,7 @@
 "error":""
 }
 ],
-"snapshots":11
+"snapshots":9
 },
 "channels":{
 "ntfy":true,
