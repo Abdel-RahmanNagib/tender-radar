@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-15T02:57:41+00:00",
+"last_run":"2026-12-15T04:54:30+00:00",
 "every_minutes":60,
-"collected":3176,
+"collected":3185,
 "matched":48,
 "new":2,
-"open":561,
+"open":563,
 "sources":[
 {
 "key":"worldbank",
@@ -15,7 +15,7 @@
 },
 {
 "key":"etimad",
-"count":201,
+"count":202,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -29,7 +29,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":1940,
+"count":1938,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -57,7 +57,7 @@
 },
 {
 "key":"dubai_esupply",
-"count":129,
+"count":139,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":30,
+"count":31,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,9 +106,9 @@
 },
 {
 "key":"google_news",
-"count":9,
+"count":8,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "error":""
 },
 {
@@ -126,25 +126,27 @@
 "error":""
 }
 ],
-"errors":[],
+"errors":[
+"https://news.google.com/rss/search?q=infrastructure+consultant+tender+Kuwait+when%3A7d&hl=: HTTP Error 429: Too Many Requests"
+],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-15T02:23:18+00:00",
+"last_seen":"2026-12-15T04:25:01+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":175,
+"count":173,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "matched":7,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1939,
+"count":1936,
 "ok":true,
 "failed_pages":0,
 "matched":10,
