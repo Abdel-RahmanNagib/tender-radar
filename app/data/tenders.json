@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-16T02:54:08+00:00",
+"generated":"2026-12-16T03:55:15+00:00",
 "office":"CEC Egypt – Delta Office – Infrastructure",
 "count":594,
 "tenders":[
@@ -130311,7 +130311,7 @@
 "id":"dewa-cd7c304269",
 "uid":"dewa:2122600152",
 "first_seen":"2026-11-26T18:56:48+00:00",
-"updated":"2026-12-09T04:47:04+00:00",
+"updated":"2026-12-16T03:55:15+00:00",
 "source_key":"dewa_tenders",
 "source":"هيئة كهرباء ومياه دبي (ديوا)",
 "kind":"rfp",
@@ -130326,7 +130326,7 @@
 "client":"Dubai Electricity & Water Authority (DEWA)",
 "reference":"2122600152",
 "published":"2026-11-10",
-"deadline":"2026-12-16",
+"deadline":"2026-12-30",
 "deadline_time":"",
 "inquiry_deadline":null,
 "opening_date":null,
@@ -130360,8 +130360,8 @@
 },
 {
 "label":"آخر موعد للتقديم",
-"date":"2026-12-16",
-"date_ar":"الأربعاء 16 ديسمبر 2026",
+"date":"2026-12-30",
+"date_ar":"الأربعاء 30 ديسمبر 2026",
 "kind":"deadline",
 "time":""
 }
@@ -130445,15 +130445,15 @@
 {
 "title":"اقرأ الإعلان وتأكد من الأهلية",
 "detail":"",
-"due":"2026-12-09",
-"due_ar":"الأربعاء 9 ديسمبر 2026",
+"due":"2026-12-16",
+"due_ar":"الأربعاء 16 ديسمبر 2026",
 "after_deadline":false
 },
 {
 "title":"احصلوا على وثائق الطرح",
 "detail":"قيمة الوثائق: 1050.00 درهم إماراتي.",
-"due":"2026-12-11",
-"due_ar":"الجمعة 11 ديسمبر 2026",
+"due":"2026-12-18",
+"due_ar":"الجمعة 18 ديسمبر 2026",
 "after_deadline":false
 },
 {
@@ -130466,43 +130466,43 @@
 {
 "title":"أرسلوا الاستفسارات قبل موعدها",
 "detail":"استخدم الإيميل الجاهز في تبويب «التواصل».",
-"due":"2026-12-11",
-"due_ar":"الجمعة 11 ديسمبر 2026",
+"due":"2026-12-20",
+"due_ar":"الأحد 20 ديسمبر 2026",
 "after_deadline":false
 },
 {
 "title":"اطلبوا الضمان الابتدائي من البنك (إن طُلب)",
 "detail":"",
-"due":"2026-12-11",
-"due_ar":"الجمعة 11 ديسمبر 2026",
+"due":"2026-12-23",
+"due_ar":"الأربعاء 23 ديسمبر 2026",
 "after_deadline":false
 },
 {
 "title":"جهّزوا العرض الفني والسير الذاتية",
 "detail":"",
-"due":"2026-12-11",
-"due_ar":"الجمعة 11 ديسمبر 2026",
+"due":"2026-12-25",
+"due_ar":"الجمعة 25 ديسمبر 2026",
 "after_deadline":false
 },
 {
 "title":"جهّزوا العرض المالي (منفصل)",
 "detail":"",
-"due":"2026-12-12",
-"due_ar":"السبت 12 ديسمبر 2026",
+"due":"2026-12-26",
+"due_ar":"السبت 26 ديسمبر 2026",
 "after_deadline":false
 },
 {
 "title":"مراجعة نهائية: التوقيعات والأختام والترقيم",
 "detail":"",
-"due":"2026-12-14",
-"due_ar":"الاثنين 14 ديسمبر 2026",
+"due":"2026-12-28",
+"due_ar":"الاثنين 28 ديسمبر 2026",
 "after_deadline":false
 },
 {
 "title":"قدّموا العرض قبل الموعد",
 "detail":"عبر نظام SRM الخاص بهيئة كهرباء ومياه دبي (srm.dewa.gov.ae) – بعد شراء وثائق المناقصة.",
-"due":"2026-12-15",
-"due_ar":"الثلاثاء 15 ديسمبر 2026",
+"due":"2026-12-29",
+"due_ar":"الثلاثاء 29 ديسمبر 2026",
 "after_deadline":false
 },
 {
@@ -130525,7 +130525,8 @@
 ],
 "excerpt":"HIRING OF CONSULTANCY SERVICES FOR DETAILED ENGINEERING DESIGN, TENDERDOCUMENTATION, CONSTRUCTION SUPERVISION, AND QUALITY ASSURANCE FOR HATTAPROJECT (INTRODUCTION OF 60 NEW 11KV FEEDERS FROM HATTA 132/11KV SUBSTATION)",
 "notes":[
-"تم تغيير آخر موعد من الأربعاء 9 ديسمبر 2026 إلى الأربعاء 16 ديسمبر 2026"
+"تم تغيير آخر موعد من الأربعاء 9 ديسمبر 2026 إلى الأربعاء 16 ديسمبر 2026",
+"تم تغيير آخر موعد من الأربعاء 16 ديسمبر 2026 إلى الأربعاء 30 ديسمبر 2026"
 ]
 },
 {
