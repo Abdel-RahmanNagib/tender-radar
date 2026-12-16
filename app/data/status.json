@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-16T16:54:15+00:00",
+"last_run":"2026-12-16T17:47:11+00:00",
 "every_minutes":60,
-"collected":3199,
+"collected":3200,
 "matched":47,
 "new":2,
-"open":607,
+"open":609,
 "sources":[
 {
 "key":"worldbank",
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":29,
+"count":31,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -94,7 +94,7 @@
 "key":"page_watch",
 "count":0,
 "ok":false,
-"failed_pages":2,
+"failed_pages":1,
 "error":"دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 },
 {
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":8,
+"count":7,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -127,8 +127,7 @@
 }
 ],
 "errors":[
-"دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>",
-"دائرة الخدمات العامة – رأس الخيمة (Coupa): HTTP Error 500: Internal Server Error"
+"دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
 "notifications_sent":2,
 "pc_helper":{
@@ -162,7 +161,7 @@
 "error":""
 }
 ],
-"snapshots":11
+"snapshots":10
 },
 "channels":{
 "ntfy":true,
