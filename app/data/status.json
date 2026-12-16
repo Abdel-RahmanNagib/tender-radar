@@ -1,9 +1,9 @@
 {
-"last_run":"2026-12-16T13:11:03+00:00",
+"last_run":"2026-12-16T14:08:27+00:00",
 "every_minutes":60,
-"collected":3194,
-"matched":47,
-"new":2,
+"collected":3167,
+"matched":45,
+"new":0,
 "open":601,
 "sources":[
 {
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":144,
+"count":146,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -64,14 +64,14 @@
 },
 {
 "key":"abudhabi_adgpg",
-"count":62,
+"count":63,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"dewa_tenders",
-"count":31,
+"count":0,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":8,
+"count":9,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -128,13 +128,13 @@
 ],
 "errors":[
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>",
-"دائرة الخدمات العامة – رأس الخيمة (Coupa): <urlopen error [Errno -2] Name or service not known>"
+"دائرة الخدمات العامة – رأس الخيمة (Coupa): HTTP Error 500: Internal Server Error"
 ],
-"notifications_sent":2,
+"notifications_sent":0,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-16T12:24:17+00:00",
+"last_seen":"2026-12-16T13:23:38+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
