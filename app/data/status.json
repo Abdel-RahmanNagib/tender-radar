@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-17T16:55:42+00:00",
+"last_run":"2026-12-17T17:47:30+00:00",
 "every_minutes":60,
-"collected":3196,
+"collected":3199,
 "matched":47,
 "new":2,
-"open":657,
+"open":659,
 "sources":[
 {
 "key":"worldbank",
@@ -29,7 +29,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":1963,
+"count":1966,
 "ok":true,
 "failed_pages":0,
 "error":""
