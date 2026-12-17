@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-16T23:45:13+00:00",
+"last_run":"2026-12-17T01:14:20+00:00",
 "every_minutes":60,
-"collected":3189,
+"collected":3187,
 "matched":47,
 "new":2,
-"open":622,
+"open":623,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":145,
+"count":143,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -161,7 +161,7 @@
 "error":""
 }
 ],
-"snapshots":4
+"snapshots":3
 },
 "channels":{
 "ntfy":true,
