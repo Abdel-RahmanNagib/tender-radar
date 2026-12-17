@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-17T22:46:44+00:00",
+"last_run":"2026-12-17T23:43:35+00:00",
 "every_minutes":60,
-"collected":3185,
-"matched":42,
+"collected":3183,
+"matched":40,
 "new":2,
-"open":669,
+"open":671,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":146,
+"count":145,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -99,14 +99,14 @@
 },
 {
 "key":"pc_relay",
-"count":13,
+"count":11,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"google_news",
-"count":10,
+"count":11,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -161,7 +161,7 @@
 "error":"https://ntfy.sh/trmail-d47a2676a218aca3846c31e5/json?poll=1&since=12h: curl exit 28, HTTP 000 curl: (28) Connection timed out after 50013 milliseconds"
 }
 ],
-"snapshots":2
+"snapshots":1
 },
 "channels":{
 "ntfy":true,
