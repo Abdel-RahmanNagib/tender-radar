@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-17T02:02:00+00:00",
+"last_run":"2026-12-17T02:56:14+00:00",
 "every_minutes":60,
-"collected":3187,
+"collected":3186,
 "matched":47,
 "new":2,
-"open":625,
+"open":627,
 "sources":[
 {
 "key":"worldbank",
@@ -57,7 +57,7 @@
 },
 {
 "key":"dubai_esupply",
-"count":109,
+"count":108,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -161,7 +161,7 @@
 "error":""
 }
 ],
-"snapshots":2
+"snapshots":1
 },
 "channels":{
 "ntfy":true,
