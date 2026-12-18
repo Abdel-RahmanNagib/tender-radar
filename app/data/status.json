@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-18T01:13:03+00:00",
+"last_run":"2026-12-18T02:01:33+00:00",
 "every_minutes":60,
-"collected":3170,
+"collected":3169,
 "matched":39,
 "new":2,
-"open":671,
+"open":673,
 "sources":[
 {
 "key":"worldbank",
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":10,
+"count":9,
 "ok":true,
 "failed_pages":0,
 "error":""
