@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-18T05:53:36+00:00",
+"last_run":"2026-12-18T07:18:48+00:00",
 "every_minutes":60,
-"collected":3178,
+"collected":3180,
 "matched":39,
-"new":2,
-"open":681,
+"new":3,
+"open":684,
 "sources":[
 {
 "key":"worldbank",
@@ -15,7 +15,7 @@
 },
 {
 "key":"etimad",
-"count":198,
+"count":197,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -57,14 +57,14 @@
 },
 {
 "key":"dubai_esupply",
-"count":124,
+"count":128,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"abudhabi_adgpg",
-"count":60,
+"count":58,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":9,
+"count":10,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -129,7 +129,7 @@
 "errors":[
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
-"notifications_sent":2,
+"notifications_sent":3,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
