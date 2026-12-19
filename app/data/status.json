@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-19T08:51:14+00:00",
+"last_run":"2026-12-19T09:48:48+00:00",
 "every_minutes":60,
-"collected":3181,
-"matched":38,
+"collected":3164,
+"matched":37,
 "new":2,
-"open":732,
+"open":734,
 "sources":[
 {
 "key":"worldbank",
@@ -22,14 +22,14 @@
 },
 {
 "key":"ungm",
-"count":153,
+"count":152,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1969,
+"count":1966,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -50,9 +50,9 @@
 },
 {
 "key":"uae_mof",
-"count":22,
+"count":40,
 "ok":true,
-"failed_pages":4,
+"failed_pages":0,
 "error":""
 },
 {
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":31,
+"count":0,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -127,10 +127,6 @@
 }
 ],
 "errors":[
-"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
 "notifications_sent":2,
