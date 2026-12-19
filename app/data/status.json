@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-19T19:45:11+00:00",
+"last_run":"2026-12-19T20:47:35+00:00",
 "every_minutes":60,
-"collected":3052,
-"matched":35,
+"collected":3197,
+"matched":39,
 "new":2,
-"open":754,
+"open":756,
 "sources":[
 {
 "key":"worldbank",
@@ -29,7 +29,7 @@
 },
 {
 "key":"oman_tenderboard",
-"count":1966,
+"count":1969,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -50,17 +50,17 @@
 },
 {
 "key":"uae_mof",
-"count":31,
+"count":40,
 "ok":true,
 "failed_pages":1,
 "error":""
 },
 {
 "key":"dubai_esupply",
-"count":0,
-"ok":false,
-"failed_pages":1,
-"error":"https://esupply.dubai.gov.ae/esop/guest/go/public/opportunity/current: HTTP Error 502: Bad Gateway"
+"count":133,
+"ok":true,
+"failed_pages":0,
+"error":""
 },
 {
 "key":"abudhabi_adgpg",
@@ -128,7 +128,6 @@
 ],
 "errors":[
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"https://esupply.dubai.gov.ae/esop/guest/go/public/opportunity/current: HTTP Error 502: Bad Gateway",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
 "notifications_sent":2,
