@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-20T07:57:25+00:00",
+"last_run":"2026-12-20T08:54:19+00:00",
 "every_minutes":60,
-"collected":3189,
+"collected":3188,
 "matched":45,
 "new":2,
-"open":777,
+"open":779,
 "sources":[
 {
 "key":"worldbank",
@@ -15,21 +15,21 @@
 },
 {
 "key":"etimad",
-"count":188,
+"count":190,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"ungm",
-"count":149,
+"count":150,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1963,
+"count":1967,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -50,9 +50,9 @@
 },
 {
 "key":"uae_mof",
-"count":31,
+"count":22,
 "ok":true,
-"failed_pages":1,
+"failed_pages":2,
 "error":""
 },
 {
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":11,
+"count":12,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -128,29 +128,30 @@
 ],
 "errors":[
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-20T07:33:48+00:00",
+"last_seen":"2026-12-20T08:26:31+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":153,
+"count":55,
 "ok":true,
-"failed_pages":3,
-"matched":5,
+"failed_pages":2,
+"matched":2,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":646,
+"count":1967,
 "ok":true,
-"failed_pages":2,
-"matched":4,
+"failed_pages":0,
+"matched":11,
 "error":""
 },
 {
@@ -162,7 +163,7 @@
 "error":""
 }
 ],
-"snapshots":2
+"snapshots":3
 },
 "channels":{
 "ntfy":true,
