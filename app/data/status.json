@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-21T15:03:09+00:00",
+"last_run":"2026-12-21T15:58:49+00:00",
 "every_minutes":60,
-"collected":3140,
-"matched":45,
+"collected":3182,
+"matched":47,
 "new":2,
-"open":643,
+"open":645,
 "sources":[
 {
 "key":"worldbank",
@@ -22,7 +22,7 @@
 },
 {
 "key":"ungm",
-"count":147,
+"count":149,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -50,10 +50,10 @@
 },
 {
 "key":"uae_mof",
-"count":0,
-"ok":false,
+"count":9,
+"ok":true,
 "failed_pages":2,
-"error":"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+"error":""
 },
 {
 "key":"dubai_esupply",
@@ -71,7 +71,7 @@
 },
 {
 "key":"dewa_tenders",
-"count":0,
+"count":31,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -135,7 +135,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-21T14:23:45+00:00",
+"last_seen":"2026-12-21T15:26:29+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -163,7 +163,7 @@
 "error":""
 }
 ],
-"snapshots":8
+"snapshots":9
 },
 "channels":{
 "ntfy":true,
