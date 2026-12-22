@@ -1,8 +1,8 @@
 {
-"last_run":"2026-12-22T17:01:22+00:00",
+"last_run":"2026-12-22T17:54:34+00:00",
 "every_minutes":60,
-"collected":3218,
-"matched":49,
+"collected":3205,
+"matched":48,
 "new":0,
 "open":683,
 "sources":[
@@ -50,7 +50,7 @@
 },
 {
 "key":"uae_mof",
-"count":39,
+"count":27,
 "ok":true,
 "failed_pages":2,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":17,
+"count":16,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -135,7 +135,7 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-22T16:24:07+00:00",
+"last_seen":"2026-12-22T17:24:02+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
