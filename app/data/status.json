@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-22T22:50:10+00:00",
+"last_run":"2026-12-22T23:48:19+00:00",
 "every_minutes":60,
-"collected":3209,
+"collected":3200,
 "matched":49,
 "new":2,
-"open":691,
+"open":693,
 "sources":[
 {
 "key":"worldbank",
@@ -50,9 +50,9 @@
 },
 {
 "key":"uae_mof",
-"count":30,
+"count":21,
 "ok":true,
-"failed_pages":1,
+"failed_pages":3,
 "error":""
 },
 {
@@ -128,21 +128,23 @@
 ],
 "errors":[
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-22T22:29:55+00:00",
+"last_seen":"2026-12-22T23:27:40+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":129,
+"count":89,
 "ok":true,
-"failed_pages":5,
-"matched":7,
+"failed_pages":4,
+"matched":5,
 "error":""
 },
 {
