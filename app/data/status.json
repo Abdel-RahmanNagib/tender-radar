@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-23T19:05:28+00:00",
+"last_run":"2026-12-23T19:55:02+00:00",
 "every_minutes":60,
-"collected":3205,
+"collected":3206,
 "matched":54,
 "new":2,
-"open":726,
+"open":728,
 "sources":[
 {
 "key":"worldbank",
@@ -50,9 +50,9 @@
 },
 {
 "key":"uae_mof",
-"count":29,
+"count":38,
 "ok":true,
-"failed_pages":1,
+"failed_pages":0,
 "error":""
 },
 {
@@ -64,14 +64,14 @@
 },
 {
 "key":"abudhabi_adgpg",
-"count":59,
+"count":58,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"dewa_tenders",
-"count":32,
+"count":30,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,9 +106,9 @@
 },
 {
 "key":"google_news",
-"count":19,
+"count":14,
 "ok":true,
-"failed_pages":0,
+"failed_pages":4,
 "error":""
 },
 {
@@ -127,14 +127,17 @@
 }
 ],
 "errors":[
-"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-"دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
+"دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>",
+"https://news.google.com/rss/search?q=%D9%85%D9%86%D8%A7%D9%82%D8%B5%D8%A9+%D8%A7%D8%B3%D8%: HTTP Error 429: Too Many Requests",
+"https://news.google.com/rss/search?q=%D9%85%D9%86%D8%A7%D9%82%D8%B5%D8%A9+%D8%B1%D8%A3%D8%: HTTP Error 429: Too Many Requests",
+"https://news.google.com/rss/search?q=design+consultancy+tender+roads+Qatar+when%3A7d&hl=en: HTTP Error 429: Too Many Requests",
+"https://news.google.com/rss/search?q=consultancy+contract+tender+sewerage+Oman+when%3A7d&h: HTTP Error 429: Too Many Requests"
 ],
 "notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-23T18:23:38+00:00",
+"last_seen":"2026-12-23T19:23:44+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
