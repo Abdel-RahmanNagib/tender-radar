@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-23T07:22:51+00:00",
+"last_run":"2026-12-23T09:00:20+00:00",
 "every_minutes":60,
-"collected":3207,
-"matched":51,
+"collected":2377,
+"matched":53,
 "new":4,
-"open":702,
+"open":706,
 "sources":[
 {
 "key":"worldbank",
@@ -15,23 +15,23 @@
 },
 {
 "key":"etimad",
-"count":197,
+"count":199,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"ungm",
-"count":154,
+"count":153,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1967,
+"count":1148,
 "ok":true,
-"failed_pages":0,
+"failed_pages":2,
 "error":""
 },
 {
@@ -50,21 +50,21 @@
 },
 {
 "key":"uae_mof",
-"count":22,
+"count":9,
 "ok":true,
-"failed_pages":2,
+"failed_pages":3,
 "error":""
 },
 {
 "key":"dubai_esupply",
-"count":127,
+"count":132,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"abudhabi_adgpg",
-"count":61,
+"count":58,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":19,
+"count":18,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -127,6 +127,9 @@
 }
 ],
 "errors":[
+"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: The read operation timed out",
+"https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders: The read operation timed out",
+"https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
@@ -135,20 +138,20 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-23T07:23:56+00:00",
+"last_seen":"2026-12-23T08:24:42+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":0,
-"ok":false,
+"count":13,
+"ok":true,
 "failed_pages":2,
 "matched":0,
-"error":"https://monaqasat.mof.gov.qa/TendersOnlineServices/SearchTenders/1: curl exit 28, HTTP 000 curl: (28) Failed to connect to monaqasat.mof.gov.qa port 443 after 21070 ms: Could not connect to server"
+"error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1969,
+"count":1958,
 "ok":true,
 "failed_pages":0,
 "matched":12,
