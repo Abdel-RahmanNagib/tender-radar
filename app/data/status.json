@@ -1,16 +1,16 @@
 {
-"last_run":"2026-12-24T20:53:20+00:00",
+"last_run":"2026-12-24T21:50:05+00:00",
 "every_minutes":60,
 "collected":3173,
 "matched":55,
 "new":2,
-"open":778,
+"open":780,
 "sources":[
 {
 "key":"worldbank",
 "count":271,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "error":""
 },
 {
@@ -127,6 +127,7 @@
 }
 ],
 "errors":[
+"https://search.worldbank.org/api/v2/procnotices?format=json&rows=50&os=0&srt=submission_da: HTTP Error 503: Service Unavailable",
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
@@ -135,14 +136,14 @@
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-24T20:23:45+00:00",
+"last_seen":"2026-12-24T21:24:10+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
 "key":"monaqasat",
-"count":170,
+"count":169,
 "ok":true,
-"failed_pages":0,
+"failed_pages":1,
 "matched":8,
 "error":""
 },
