@@ -1,9 +1,9 @@
 {
-"last_run":"2026-12-25T18:58:12+00:00",
+"last_run":"2026-12-25T19:51:25+00:00",
 "every_minutes":60,
 "collected":3240,
 "matched":57,
-"new":2,
+"new":0,
 "open":814,
 "sources":[
 {
@@ -130,11 +130,11 @@
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
-"notifications_sent":2,
+"notifications_sent":0,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-25T18:24:19+00:00",
+"last_seen":"2026-12-25T19:24:11+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
