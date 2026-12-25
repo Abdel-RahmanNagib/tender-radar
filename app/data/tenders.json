@@ -1,8 +1,591 @@
 {
-"generated":"2026-12-25T01:20:15+00:00",
+"generated":"2026-12-25T02:59:53+00:00",
 "office":"CEC Egypt – Delta Office – Infrastructure",
-"count":991,
+"count":994,
 "tenders":[
+{
+"id":"bh-80fa4b1220",
+"uid":"bh:238814116",
+"first_seen":"2026-12-25T02:59:53+00:00",
+"updated":"2026-12-25T02:59:53+00:00",
+"source_key":"bahrain_tb",
+"source":"مجلس المناقصات والمزايدات – البحرين",
+"kind":"rfp",
+"notice_type":"External",
+"notice_type_ar":"External",
+"title":"PRE & POST Contract Engineering Consultancy Services For The Renovation and Refurbishment of Staff Accommodation at University of Bahrain Sakhir Campus",
+"is_arabic":false,
+"summary":"Tender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating …",
+"country":"Bahrain",
+"country_ar":"البحرين",
+"flag":"🇧🇭",
+"client":"University of Bahrain",
+"reference":"UOBP/8/2026",
+"published":"2026-11-24",
+"deadline":"2027-01-06",
+"deadline_time":"",
+"inquiry_deadline":null,
+"opening_date":null,
+"method":"",
+"method_ar":"",
+"activity":"",
+"funding":"",
+"booklet_price":"",
+"guarantee":"",
+"contract_duration":"",
+"match":{
+"level":"low",
+"level_ar":"محتمل",
+"score":6,
+"disciplines":[
+"تصميم هندسي مدني عام"
+],
+"ids":[
+"civil_general"
+]
+},
+"dates":[
+{
+"label":"تاريخ النشر",
+"date":"2026-11-24",
+"date_ar":"الثلاثاء 24 نوفمبر 2026",
+"kind":"published",
+"time":""
+},
+{
+"label":"آخر موعد للتقديم",
+"date":"2027-01-06",
+"date_ar":"الأربعاء 6 يناير 2027",
+"kind":"deadline",
+"time":""
+}
+],
+"contacts":[
+{
+"title":"جهة التعاقد – للاستفسار عن المشروع",
+"name":"",
+"org":"University of Bahrain",
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"phones":[
+{
+"display":"+97317566666",
+"tel":"+97317566666",
+"whatsapp":""
+},
+{
+"display":"+973 1758 7855",
+"tel":"+97317587855",
+"whatsapp":""
+}
+],
+"address":"",
+"website":"https://etendering.tenderboard.gov.bh"
+},
+{
+"title":"مجلس المناقصات والمزايدات – البحرين (الدعم الفني)",
+"phones":[
+{
+"display":"+973 1756 6666",
+"tel":"+97317566666",
+"whatsapp":""
+}
+],
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"website":"https://etendering.tenderboard.gov.bh",
+"hours":"الأحد–الأربعاء 7:00–14:15، الخميس 7:00–14:00",
+"source":"بوابة المناقصات الإلكترونية – البحرين",
+"kind":"support"
+}
+],
+"inquiry_how":"الاستفسارات كتابةً لجهة التواصل قبل الموعد المحدد في وثائق الطرح.",
+"documents":[
+{
+"title":"وثائق الطرح (الكراسة / RFP)",
+"detail":"تنزيلها أو شراؤها من الجهة أو البوابة، والاحتفاظ بإيصال الشراء.",
+"from_notice":false
+},
+{
+"title":"العرض الفني",
+"detail":"فهم المهمة، المنهجية وخطة العمل، البرنامج الزمني، والهيكل التنظيمي للفريق.",
+"from_notice":false
+},
+{
+"title":"السير الذاتية للخبراء الرئيسيين",
+"detail":"موقّعة، مع خطابات التفرغ والالتزام.",
+"from_notice":false
+},
+{
+"title":"جدول المشاريع المماثلة وشهادات العملاء",
+"detail":"مرتبطة بنطاق المهمة.",
+"from_notice":false
+},
+{
+"title":"العرض المالي",
+"detail":"في ملف أو مظروف منفصل حسب نموذج الجهة.",
+"from_notice":false
+},
+{
+"title":"ضمان العطاء / الضمان الابتدائي",
+"detail":"إذا نصّت عليه الوثائق — ابدأ إجراءات البنك مبكراً.",
+"from_notice":false
+},
+{
+"title":"المستندات القانونية وتفويض التوقيع",
+"detail":"السجل التجاري، الترخيص، شهادة القيد، وتوكيل المفوَّض بالتوقيع.",
+"from_notice":true
+}
+],
+"conditions":[
+".يجب ألا تتضمن العروض الفنية السعر أو أي شيء يتعلق به، وإلا سوف يتم استبعاد العطاء",
+"Firms that do not meet these minimum requirements will be disqualified:",
+"يجب أن تكون الشركة استشارية هندسية مؤهلة مسبقاً ومرخصة من قِبل \"مجلس تنظيم مزاولة المهن الهندسية\" (CRPEP) ضمن الفئة (أ) أو (ب) أو (ج).",
+"وتُعتبر الشركة مستوفية للشروط تماماً إذا كانت حاصلة على ترخيص تأهيل مسبق ضمن الفئة المذكورة في إعلان المناقصة، على أن يكون هذا الترخيص سارياً يوم نشر المناقصة",
+"For Two-envelope tenders, bidders, are requested to attach the initial bond as stated above and it must be included within the technical bid.",
+"The initial bond should be in the form of a Certified Cheque, Bank Guarantee, Insurance Policy or Bank Transfer (or as specified in the Tender Documents) valid for the duration specified above.",
+"If the bidder chooses to submit the initial bond in the form of a Bank transfer, the guarantee amount must be provided as a fixed amount mentioned and not as a percentage of the bid value.",
+"Small and Medium Enterprises (SMEs)are eligible to obtain 10% preference in the financial evaluation stage when participating in tenders, and in auctions related to service facilities within government entities premises, however this shall not apply to tenders of a special nature."
+],
+"doc_note":"",
+"submission_line":"",
+"steps":[
+{
+"title":"اقرأ الإعلان وتأكد من الأهلية",
+"detail":"",
+"due":"2026-12-25",
+"due_ar":"الجمعة 25 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"احصلوا على وثائق الطرح",
+"detail":"من الجهة أو البوابة المذكورة.",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"سجّلوا في الاجتماع التمهيدي أو زيارة الموقع (إن وُجدت)",
+"detail":"المواعيد في وثائق الطرح.",
+"due":null,
+"due_ar":"حسب الوثائق",
+"after_deadline":false
+},
+{
+"title":"أرسلوا الاستفسارات قبل موعدها",
+"detail":"استخدم الإيميل الجاهز في تبويب «التواصل».",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"اطلبوا الضمان الابتدائي من البنك (إن طُلب)",
+"detail":"",
+"due":"2026-12-30",
+"due_ar":"الأربعاء 30 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض الفني والسير الذاتية",
+"detail":"",
+"due":"2027-01-01",
+"due_ar":"الجمعة 1 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض المالي (منفصل)",
+"detail":"",
+"due":"2027-01-02",
+"due_ar":"السبت 2 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"مراجعة نهائية: التوقيعات والأختام والترقيم",
+"detail":"",
+"due":"2027-01-04",
+"due_ar":"الاثنين 4 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"قدّموا العرض قبل الموعد",
+"detail":"بالطريقة المحددة في الإعلان (إيميل أو بوابة أو تسليم باليد).",
+"due":"2027-01-05",
+"due_ar":"الثلاثاء 5 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"احضروا فتح المظاريف وتابعوا التقييم",
+"detail":"",
+"due":null,
+"due_ar":"بعد الموعد النهائي",
+"after_deadline":true
+}
+],
+"links":[
+{
+"label":"فتح الإعلان الرسمي",
+"url":"https://www.tenderboard.gov.bh/TenderDetails/?id=589%2f2026%2fBTB+(UOBP%2f8%2f2026)"
+}
+],
+"excerpt":"PRE & POST Contract Engineering Consultancy Services For The Renovation and Refurbishment of Staff Accommodation at University of Bahrain Sakhir Campus | University of Bahrain\nTender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\neTendering Login\nCreate an Account in eTendering\nعربي\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\nSearch\nTender Details\nHome\nTender Details\nPRE & POST Contract Engineering Consultancy Services For The Renovation and Refurbishment of Staff Accommodation at University of Bahrain Sakhir Campus\nTender Number: 589/2026/BTB (UOBP/8/2026)\nPA Ref Number: UOBP/8/2026\nTender Description\nThe University of Bahrain invites proposals for comprehensive Pre and Post Contract Engineering Consultancy Services for the major renovation and refurbishment of staff accommodation facilities at the Sakhir Campus The scope covers condition assessment detailed technical specifications Bill of Quantities tender documentation as well as fulltime construction supervision and contract administration during the execution phase\nIssued by\nUniversity of Bahrain\nInternal/External\nExternal\nInvitation Method\nPublic (LOCAL GCC)\nClassification/CPV Codes\n-->\n45000000-7 - Construction work\n-->\nInitial Bond\nBD 100\nBid Validity / Initial Bond Validity Period (Days)\n18",
+"notes":[]
+},
+{
+"id":"bh-d0d32e36ea",
+"uid":"bh:238814772",
+"first_seen":"2026-12-25T02:59:53+00:00",
+"updated":"2026-12-25T02:59:53+00:00",
+"source_key":"bahrain_tb",
+"source":"مجلس المناقصات والمزايدات – البحرين",
+"kind":"rfp",
+"notice_type":"External",
+"notice_type_ar":"External",
+"title":"Provision of Engineering Design and Drafting Services",
+"is_arabic":false,
+"summary":"Tender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating …",
+"country":"Bahrain",
+"country_ar":"البحرين",
+"flag":"🇧🇭",
+"client":"Bapco Refining",
+"reference":"BE2630000506",
+"published":"2026-11-23",
+"deadline":"2027-01-06",
+"deadline_time":"",
+"inquiry_deadline":null,
+"opening_date":null,
+"method":"",
+"method_ar":"",
+"activity":"",
+"funding":"",
+"booklet_price":"",
+"guarantee":"",
+"contract_duration":"",
+"match":{
+"level":"low",
+"level_ar":"محتمل",
+"score":6,
+"disciplines":[
+"تصميم هندسي مدني عام"
+],
+"ids":[
+"civil_general"
+]
+},
+"dates":[
+{
+"label":"تاريخ النشر",
+"date":"2026-11-23",
+"date_ar":"الاثنين 23 نوفمبر 2026",
+"kind":"published",
+"time":""
+},
+{
+"label":"آخر موعد للتقديم",
+"date":"2027-01-06",
+"date_ar":"الأربعاء 6 يناير 2027",
+"kind":"deadline",
+"time":""
+}
+],
+"contacts":[
+{
+"title":"جهة التعاقد – للاستفسار عن المشروع",
+"name":"",
+"org":"Bapco Refining",
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"phones":[
+{
+"display":"+97317566666",
+"tel":"+97317566666",
+"whatsapp":""
+},
+{
+"display":"+973 1758 7855",
+"tel":"+97317587855",
+"whatsapp":""
+}
+],
+"address":"",
+"website":"https://etendering.tenderboard.gov.bh"
+},
+{
+"title":"مجلس المناقصات والمزايدات – البحرين (الدعم الفني)",
+"phones":[
+{
+"display":"+973 1756 6666",
+"tel":"+97317566666",
+"whatsapp":""
+}
+],
+"emails":[
+"helpdesk@tenderboard.gov.bh",
+"info@tenderboard.gov.bh"
+],
+"website":"https://etendering.tenderboard.gov.bh",
+"hours":"الأحد–الأربعاء 7:00–14:15، الخميس 7:00–14:00",
+"source":"بوابة المناقصات الإلكترونية – البحرين",
+"kind":"support"
+}
+],
+"inquiry_how":"الاستفسارات كتابةً لجهة التواصل قبل الموعد المحدد في وثائق الطرح.",
+"documents":[
+{
+"title":"وثائق الطرح (الكراسة / RFP)",
+"detail":"تنزيلها أو شراؤها من الجهة أو البوابة، والاحتفاظ بإيصال الشراء.",
+"from_notice":false
+},
+{
+"title":"العرض الفني",
+"detail":"فهم المهمة، المنهجية وخطة العمل، البرنامج الزمني، والهيكل التنظيمي للفريق.",
+"from_notice":false
+},
+{
+"title":"السير الذاتية للخبراء الرئيسيين",
+"detail":"موقّعة، مع خطابات التفرغ والالتزام.",
+"from_notice":false
+},
+{
+"title":"جدول المشاريع المماثلة وشهادات العملاء",
+"detail":"مرتبطة بنطاق المهمة.",
+"from_notice":false
+},
+{
+"title":"العرض المالي",
+"detail":"في ملف أو مظروف منفصل حسب نموذج الجهة.",
+"from_notice":false
+},
+{
+"title":"ضمان العطاء / الضمان الابتدائي",
+"detail":"إذا نصّت عليه الوثائق — ابدأ إجراءات البنك مبكراً.",
+"from_notice":false
+},
+{
+"title":"المستندات القانونية وتفويض التوقيع",
+"detail":"السجل التجاري، الترخيص، شهادة القيد، وتوكيل المفوَّض بالتوقيع.",
+"from_notice":true
+}
+],
+"conditions":[
+"The scope of services consists of the provision of Mechanical, Electrical, Civil and Structural Engineering Designer Services at Bapco Refining Offices and from the Contractor Office as and when required during the term of contract.",
+"KeyQualification and Evaluation criteria",
+"MandatoryCriteria: The Biddershall provide the following details along with documentary evidence.",
+"Only thebids complying with all Mandatory Criteria will be considered for technicaland commercial evaluation.",
+"The Bidder shall have a minimum offive (5) years of experience in providing Engineering Design & DraftingServices in Oil & Gas, Refining, Petrochemical, LNG, Power, or similarindustrial facilities.",
+"The Biddershall submit details of Engineering Design & Drafting Services executedduring the last five (5) years in Oil & Gas, Refining, Petrochemical,LNG, Power, or similar industrial facilities.",
+"The submitted information shalldemonstrate the Bidder's capability in providing Mechanical, Electrical,Civil & Structural Design & Drafting Services, SmartPlant 3D (S3D),SmartPlant P&ID (SPID), SmartPlant Electrical (SPEL), SmartPlantFoundation (SPF) support, Document Control Services, and As-BuiltDocumentation, for evaluation by the Company.",
+"TheBidder shall provide a Formal Commitment Letter confirming that the required manpower meeting thespecified qualification and experience requirements shall be made availableupon Contract Award as and when requested by the Company and/or submit details of currently available personnel in Appendix C ."
+],
+"doc_note":"",
+"submission_line":"",
+"steps":[
+{
+"title":"اقرأ الإعلان وتأكد من الأهلية",
+"detail":"",
+"due":"2026-12-25",
+"due_ar":"الجمعة 25 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"احصلوا على وثائق الطرح",
+"detail":"من الجهة أو البوابة المذكورة.",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"سجّلوا في الاجتماع التمهيدي أو زيارة الموقع (إن وُجدت)",
+"detail":"المواعيد في وثائق الطرح.",
+"due":null,
+"due_ar":"حسب الوثائق",
+"after_deadline":false
+},
+{
+"title":"أرسلوا الاستفسارات قبل موعدها",
+"detail":"استخدم الإيميل الجاهز في تبويب «التواصل».",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"اطلبوا الضمان الابتدائي من البنك (إن طُلب)",
+"detail":"",
+"due":"2026-12-30",
+"due_ar":"الأربعاء 30 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض الفني والسير الذاتية",
+"detail":"",
+"due":"2027-01-01",
+"due_ar":"الجمعة 1 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"جهّزوا العرض المالي (منفصل)",
+"detail":"",
+"due":"2027-01-02",
+"due_ar":"السبت 2 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"مراجعة نهائية: التوقيعات والأختام والترقيم",
+"detail":"",
+"due":"2027-01-04",
+"due_ar":"الاثنين 4 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"قدّموا العرض قبل الموعد",
+"detail":"بالطريقة المحددة في الإعلان (إيميل أو بوابة أو تسليم باليد).",
+"due":"2027-01-05",
+"due_ar":"الثلاثاء 5 يناير 2027",
+"after_deadline":false
+},
+{
+"title":"احضروا فتح المظاريف وتابعوا التقييم",
+"detail":"",
+"due":null,
+"due_ar":"بعد الموعد النهائي",
+"after_deadline":true
+}
+],
+"links":[
+{
+"label":"فتح الإعلان الرسمي",
+"url":"https://www.tenderboard.gov.bh/TenderDetails/?id=580%2f2026%2fBTB+(BE2630000506)"
+}
+],
+"excerpt":"Provision of Engineering Design and Drafting Services | Bapco Refining\nTender Board - Kingdom of Bahrain\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\neTendering Login\nCreate an Account in eTendering\nعربي\nAbout Overview\nVision & Mission\nBoard Members\nSecretary General\nOrganisation Structure\nQuality Policy\nSustainable Development Goals\nDigital Transformation\nLegislation Laws\nDecisions\nCirculars\nPA Guide\nGuideline for Suppliers & Contractors in Government Procurement\nGuide Regulating Partnerships Between Public and Private Sectors\nTenders Published Tenders\nTo be Opened This Week\nTender Opening Results\nLive Opening\nAwarded Tenders\nPrequalified Vendors\nProcurement Plans\nArchived Tenders\nServices Process\neForms\nTraining Courses\nStandard Electronic Request Template\nStandard Electronic Report\nMedia News\nAnnual Reports\nFAQ Supplier FAQ\nGeneral FAQ\nSearch\nTender Details\nHome\nTender Details\nProvision of Engineering Design and Drafting Services\nTender Number: 580/2026/BTB (BE2630000506)\nPA Ref Number: BE2630000506\nTender Description\nThe scope of services consists of the provision of Mechanical, Electrical, Civil and Structural Engineering Designer Services at Bapco Refining Offices and from the Contractor Office as and when required during the term of contract. The scope includes establishing drafting workspaces and coordination protocols between Bapco Refining and Contractors, organize drafting data sources, drawing templates and standards for Mechanical, Electrical and Civil and Structural engineering disciplines. Coordinate access to legacy drawings and documents for reference and updates. Ensure drafting software and tools are configured to meet project requirements.\nIssued by\nBapco Refining\nInternal/External\nExternal\nInvitation Method\nPublic (LOCAL GCC)\nClassification/CPV Codes\n-->\n76000000-3 - Services related to the oil and gas industry\n-->\nInitial Bond\nBD 5000\nBid Valid",
+"notes":[]
+},
+{
+"id":"rss-93c95499de",
+"uid":"rss:https://news.google.com/rss/articles/CBMitgtBVV95cUxNbUN3OFZ5bGRvWmFYN09JWHZJQVhoVlNpOEhVWGhTR1pneVJVeUdmWnp4Vnhpa1B4YVo0WW1oaUxhRGxiM3dDczdia0ZKa3RYSUk5bkFTbEdCWUpadFRDbVlWRkx5MDJ5NEQtcHhaRnNuMkRMNlRfdktXdXRjWkJzSk5mdmNtYk5zTGoybE9wd3lqZnZwMmpJU0JPQU9qNERjOUlQNk8zTmQ2V3dfTnlVQ1Joem5XSjhlcHFtbFhtX1V1dGdwWFVuNGFwRHJNT1NjbUE5dUQ2VWhKc3M4Zjkzalg2MjdmdXMyTzZVdzNZRHBmTjAyTmNFaDFwWHNnLTBHRTBvUE1ZYndGVkZYNFBEOVA1Y2VIVEh1SGNHcFpxR19HamVtQVdQTHNjRjl3YWJGTzlSQU9zN0N1dDI0d2lZakNqSExydHZUaFRpN3ZaUDhNQjh5U0E1NXE0alVsa0djbjdqVnFCM0puaVBNbGVJMzlUeEZmRTRfYUVaSDBaNm9hdHM4WmIwalZCN19WMndRTlFqTXNGOEdsWEVDQjlpeDJ3MjFiNG91ekQ4TGZHZU15SDNOMXE0NWpvUUFmUzNZdmZPMlpXNFNzVjFxUkNYaEY1VEt0UXdNLTBfeHJ5WHJScHg3cHEwQ2VUbm9tOVVSOFBwU2tqMGUtd1Y4TWRDdHcta3R4OS1oYXJYT2NhY3pQdXVYRzN1dGFOZGpCLUZWeXZraXhQcU4tNEhkNHhZVjFZemhDSXpzbjE2RmR4SER3WWc1NTEyQ28zaXhSaUQ0eVJGSEtZQUlIVnhieG9GUzBUcm1KbUw1TUswWmhOakg5RHFBaGxCYUNPN05wTnpqMHBDaVBNNDI1dFBYMk9NbnN1N0lPRHZGUHU4UzVGSUVNWWxPazNmYTBWMlY4U255SkVteDUzREFUUGZKVVdGYlNXUzV3WGM4ZS1ZV090SkxERmxpNWg5NU1YUlMzelp5RjRDWXJHLW5zSzdTMDJxSExBYXUybjEzQ0lWbWpEUndxbjNtOThRMktRY1k0WURxX3NDc2VfMmNGcHNDVVZIdGRpci1oQjRROEVXcnRHNkk2Q2NPSWgzRU5DYkU3Skdqb25hYWNTVUdhYUkybUE1ZHVNQjE1ZWlRekNHYkJsa200elAzM1paNFJGaWdBTVU1WmppWjZzeGdjRWU3RWZ2X2pjbWUwYl9Ra0tRYllGdFp6bmlYTlFIQVBkWGRsM252WktaWllKU2VJWmlxZi1POVFFRkZFSy1SaE9PWWFxZzRjQUFHVE5ZRjdXNDBjNmlMaExURlR6QkJOU0xmM2pySktrVkN4MzQtV2hzaEVsVEQ4RFB6aTBFOXFLakdPOVFTd1g4dnZFTzVGS2VfMF92Q3haeE43SjBnaV9XZXNSQXNyYVk4UW1URGQyd3NaeWQxckxpWWNkS3pabU9IbnFnTkJVOGVPMHNENDFkY2twS0x0Wi1YX010X2xHWXRGYWZiNmV5VlpKNnprOVNOVnNBd2QwRjY1RFlkVk4xdUlzcFp5Vko2YlpSdXItNnpIRjJ2WF9KbEZ2NFVBRDU0OTdfQS1MY1NudFNxYjc5MzlsOXViZ2p5cTNFRWdyOExmRWk1d3lmS0NmQlBEUVlUdjlId3RTeEVFWXI3Nm1vblFKekJ5a3lWWFo5NzI2RlFtRlVYdGdYWjd6UkFYX0ZvRzRLMnZ6dG9nRlJZNHVqX0lFNHNkNXF0dXI5UU1TRTg4SS1nZ3I3MDVCXzdhZDVKZ1NHaFNlOWg5bTZfbmgya1llbjVQZktYd1lOVVNVZHhMUkJkOC1fM2V2anBrT1ZCN1JoUnhnRVFNTlk0UzBXZks1c1BSS2JFVkQ2NXZPaUNzcU5rR1kweS1TS2w3UUpYbWpqQzlvMDRCbTVmekxGN3FMVHp1dXlnUGRvTzVFYU84MDYzMzFpWGp3?oc=5",
+"first_seen":"2026-12-25T02:59:53+00:00",
+"updated":"2026-12-25T02:59:53+00:00",
+"source_key":"google_news",
+"source":"أخبار الطروحات – مباشر",
+"kind":"news",
+"notice_type":"News lead",
+"notice_type_ar":"خبر عن طرح – يحتاج تأكيد",
+"title":"إعلان شركة مدينة المعرفة الاقتصادية عن توقيع شركتها التابعة عقداً لإعداد التصاميم التفصيلية وتقديم الخدمات الاستشارية الهندسية لمشروع حدائق المعرفة مع شركة الديار السعودية للاستشارات الهندسية | مباشر - مباشر",
+"is_arabic":true,
+"summary":"إعلان شركة مدينة المعرفة الاقتصادية عن توقيع شركتها التابعة عقداً لإعداد التصاميم التفصيلية وتقديم الخدمات الاستشارية الهندسية لمشروع حدائق المعرفة مع شركة الديار السعودية للاستشارات الهندسية | مباشر مباشر",
+"country":"Saudi Arabia",
+"country_ar":"السعودية",
+"flag":"🇸🇦",
+"client":"",
+"reference":"",
+"published":"2026-12-23",
+"deadline":null,
+"deadline_time":"",
+"inquiry_deadline":null,
+"opening_date":null,
+"method":"",
+"method_ar":"",
+"activity":"",
+"funding":"",
+"booklet_price":"",
+"guarantee":"",
+"contract_duration":"",
+"match":{
+"level":"low",
+"level_ar":"محتمل",
+"score":5,
+"disciplines":[
+"تصميم هندسي مدني عام"
+],
+"ids":[
+"civil_general"
+]
+},
+"dates":[
+{
+"label":"تاريخ النشر",
+"date":"2026-12-23",
+"date_ar":"الأربعاء 23 ديسمبر 2026",
+"kind":"published",
+"time":""
+}
+],
+"contacts":[
+{
+"title":"جهة التعاقد – للاستفسار عن المشروع",
+"name":"",
+"org":"",
+"emails":[],
+"phones":[],
+"address":"",
+"website":"",
+"note":"لم تُذكر أرقام أو إيميلات في البيانات المتاحة — افتح الإعلان الرسمي لمعرفة جهة التواصل."
+}
+],
+"inquiry_how":"لا توجد جهة تواصل مؤكدة بعد — ابحثوا عن الإعلان الرسمي.",
+"documents":[
+{
+"title":"تأكيد الإعلان الرسمي أولاً",
+"detail":"هذا خبر منشور عن طرح؛ تأكد من الإعلان الرسمي لدى الجهة قبل البدء.",
+"from_notice":false
+},
+{
+"title":"ملف التأهيل العام جاهزاً",
+"detail":"الملف التعريفي + المشاريع المماثلة + التراخيص، لحين صدور الوثائق.",
+"from_notice":false
+}
+],
+"conditions":[],
+"doc_note":"",
+"submission_line":"",
+"steps":[
+{
+"title":"ابحثوا عن الإعلان الرسمي",
+"detail":"استخدموا زر «ابحث عن الإعلان الرسمي» أو موقع الجهة.",
+"due":"2026-12-25",
+"due_ar":"الجمعة 25 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"حددوا الجهة وطريقة الحصول على الوثائق",
+"detail":"",
+"due":"2026-12-27",
+"due_ar":"الأحد 27 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"جهّزوا ملف التأهيل العام",
+"detail":"الملف التعريفي + المشاريع المماثلة + التراخيص.",
+"due":"2026-12-30",
+"due_ar":"الأربعاء 30 ديسمبر 2026",
+"after_deadline":false
+},
+{
+"title":"بعد العثور على الإعلان: اتبعوا خطواته",
+"detail":"الرادار سيلتقطه غالباً من المصدر الرسمي.",
+"due":null,
+"due_ar":"لاحقاً",
+"after_deadline":false
+}
+],
+"links":[
+{
+"label":"فتح الإعلان الرسمي",
+"url":"https://news.google.com/rss/articles/CBMitgtBVV95cUxNbUN3OFZ5bGRvWmFYN09JWHZJQVhoVlNpOEhVWGhTR1pneVJVeUdmWnp4Vnhpa1B4YVo0WW1oaUxhRGxiM3dDczdia0ZKa3RYSUk5bkFTbEdCWUpadFRDbVlWRkx5MDJ5NEQtcHhaRnNuMkRMNlRfdktXdXRjWkJzSk5mdmNtYk5zTGoybE9wd3lqZnZwMmpJU0JPQU9qNERjOUlQNk8zTmQ2V3dfTnlVQ1Joem5XSjhlcHFtbFhtX1V1dGdwWFVuNGFwRHJNT1NjbUE5dUQ2VWhKc3M4Zjkzalg2MjdmdXMyTzZVdzNZRHBmTjAyTmNFaDFwWHNnLTBHRTBvUE1ZYndGVkZYNFBEOVA1Y2VIVEh1SGNHcFpxR19HamVtQVdQTHNjRjl3YWJGTzlSQU9zN0N1dDI0d2lZakNqSExydHZUaFRpN3ZaUDhNQjh5U0E1NXE0alVsa0djbjdqVnFCM0puaVBNbGVJMzlUeEZmRTRfYUVaSDBaNm9hdHM4WmIwalZCN19WMndRTlFqTXNGOEdsWEVDQjlpeDJ3MjFiNG91ekQ4TGZHZU15SDNOMXE0NWpvUUFmUzNZdmZPMlpXNFNzVjFxUkNYaEY1VEt0UXdNLTBfeHJ5WHJScHg3cHEwQ2VUbm9tOVVSOFBwU2tqMGUtd1Y4TWRDdHcta3R4OS1oYXJYT2NhY3pQdXVYRzN1dGFOZGpCLUZWeXZraXhQcU4tNEhkNHhZVjFZemhDSXpzbjE2RmR4SER3WWc1NTEyQ28zaXhSaUQ0eVJGSEtZQUlIVnhieG9GUzBUcm1KbUw1TUswWmhOakg5RHFBaGxCYUNPN05wTnpqMHBDaVBNNDI1dFBYMk9NbnN1N0lPRHZGUHU4UzVGSUVNWWxPazNmYTBWMlY4U255SkVteDUzREFUUGZKVVdGYlNXUzV3WGM4ZS1ZV090SkxERmxpNWg5NU1YUlMzelp5RjRDWXJHLW5zSzdTMDJxSExBYXUybjEzQ0lWbWpEUndxbjNtOThRMktRY1k0WURxX3NDc2VfMmNGcHNDVVZIdGRpci1oQjRROEVXcnRHNkk2Q2NPSWgzRU5DYkU3Skdqb25hYWNTVUdhYUkybUE1ZHVNQjE1ZWlRekNHYkJsa200elAzM1paNFJGaWdBTVU1WmppWjZzeGdjRWU3RWZ2X2pjbWUwYl9Ra0tRYllGdFp6bmlYTlFIQVBkWGRsM252WktaWllKU2VJWmlxZi1POVFFRkZFSy1SaE9PWWFxZzRjQUFHVE5ZRjdXNDBjNmlMaExURlR6QkJOU0xmM2pySktrVkN4MzQtV2hzaEVsVEQ4RFB6aTBFOXFLakdPOVFTd1g4dnZFTzVGS2VfMF92Q3haeE43SjBnaV9XZXNSQXNyYVk4UW1URGQyd3NaeWQxckxpWWNkS3pabU9IbnFnTkJVOGVPMHNENDFkY2twS0x0Wi1YX010X2xHWXRGYWZiNmV5VlpKNnprOVNOVnNBd2QwRjY1RFlkVk4xdUlzcFp5Vko2YlpSdXItNnpIRjJ2WF9KbEZ2NFVBRDU0OTdfQS1MY1NudFNxYjc5MzlsOXViZ2p5cTNFRWdyOExmRWk1d3lmS0NmQlBEUVlUdjlId3RTeEVFWXI3Nm1vblFKekJ5a3lWWFo5NzI2RlFtRlVYdGdYWjd6UkFYX0ZvRzRLMnZ6dG9nRlJZNHVqX0lFNHNkNXF0dXI5UU1TRTg4SS1nZ3I3MDVCXzdhZDVKZ1NHaFNlOWg5bTZfbmgya1llbjVQZktYd1lOVVNVZHhMUkJkOC1fM2V2anBrT1ZCN1JoUnhnRVFNTlk0UzBXZks1c1BSS2JFVkQ2NXZPaUNzcU5rR1kweS1TS2w3UUpYbWpqQzlvMDRCbTVmekxGN3FMVHp1dXlnUGRvTzVFYU84MDYzMzFpWGp3?oc=5"
+},
+{
+"label":"ابحث عن الإعلان الرسمي",
+"url":"https://www.google.com/search?q=%D8%A5%D8%B9%D9%84%D8%A7%D9%86+%D8%B4%D8%B1%D9%83%D8%A9+%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9+%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9+%D8%B9%D9%86+%D8%AA%D9%88%D9%82%D9%8A%D8%B9+%D8%B4%D8%B1%D9%83%D8%AA%D9%87%D8%A7+%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9+%D8%B9%D9%82%D8%AF%D8%A7%D9%8B+%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF+%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%85%D9%8A%D9%85+%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84%D9%8A%D8%A9+%D9%88%D8%AA%D9%82%D8%AF%D9%8A%D9%85+%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA+%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A%D8%A9+%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9+%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9+%D8%AD%D8%AF%D8%A7%D8%A6%D9%82+%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D8%A9+%D9%85%D8%B9+%D8%B4%D8%B1%D9%83%D8%A9+%D8%A7%D9%84%D8%AF%D9%8A%D8%A7%D8%B1+%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9+%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9+%7C+%D9%85%D8%A8%D8%A7%D8%B4%D8%B1+-+%D9%85%D8%A8%D8%A7%D8%B4%D8%B1+%D9%85%D9%86%D8%A7%D9%82%D8%B5%D8%A9"
+}
+],
+"excerpt":"إعلان شركة مدينة المعرفة الاقتصادية عن توقيع شركتها التابعة عقداً لإعداد التصاميم التفصيلية وتقديم الخدمات الاستشارية الهندسية لمشروع حدائق المعرفة مع شركة الديار السعودية للاستشارات الهندسية | مباشر مباشر",
+"notes":[]
+},
 {
 "id":"bh-65e9c08c44",
 "uid":"bh:238797726",
