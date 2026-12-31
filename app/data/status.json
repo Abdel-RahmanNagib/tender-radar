@@ -1,10 +1,10 @@
 {
-"last_run":"2026-12-31T10:59:43+00:00",
+"last_run":"2026-12-31T18:48:18+00:00",
 "every_minutes":60,
-"collected":3243,
+"collected":3270,
 "matched":47,
-"new":4,
-"open":879,
+"new":2,
+"open":881,
 "sources":[
 {
 "key":"worldbank",
@@ -15,28 +15,28 @@
 },
 {
 "key":"etimad",
-"count":213,
+"count":214,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"ungm",
-"count":153,
+"count":156,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"oman_tenderboard",
-"count":1988,
+"count":1990,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"bahrain_tb",
-"count":170,
+"count":180,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -57,14 +57,14 @@
 },
 {
 "key":"dubai_esupply",
-"count":166,
+"count":177,
 "ok":true,
 "failed_pages":0,
 "error":""
 },
 {
 "key":"abudhabi_adgpg",
-"count":53,
+"count":52,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -106,7 +106,7 @@
 },
 {
 "key":"google_news",
-"count":5,
+"count":6,
 "ok":true,
 "failed_pages":0,
 "error":""
@@ -131,11 +131,11 @@
 "https://mof.gov.ae/wp-admin/admin-ajax.php: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
 "دائرة الأشغال العامة والزراعة – الفجيرة: <urlopen error timed out>"
 ],
-"notifications_sent":4,
+"notifications_sent":2,
 "pc_helper":{
 "linked":true,
 "label":"قطر وعُمان",
-"last_seen":"2026-12-31T10:24:52+00:00",
+"last_seen":"2026-12-31T18:24:42+00:00",
 "host":"DESKTOP-OVTV5PG",
 "sources":[
 {
@@ -144,11 +144,11 @@
 "ok":false,
 "failed_pages":2,
 "matched":0,
-"error":"https://monaqasat.mof.gov.qa/TendersOnlineServices/SearchTenders/1: curl exit 28, HTTP 000 curl: (28) Failed to connect to monaqasat.mof.gov.qa port 443 after 21183 ms: Could not connect to server"
+"error":"https://monaqasat.mof.gov.qa/TendersOnlineServices/SearchTenders/1: curl exit 28, HTTP 000 curl: (28) Failed to connect to monaqasat.mof.gov.qa port 443 after 21048 ms: Could not connect to server"
 },
 {
 "key":"oman_tenderboard",
-"count":1981,
+"count":1990,
 "ok":true,
 "failed_pages":0,
 "matched":10,
